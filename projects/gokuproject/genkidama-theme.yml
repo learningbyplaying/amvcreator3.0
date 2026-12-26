@@ -1,0 +1,548 @@
+name: genkidama-theme
+sources:
+  bdz290: &bdz290 /anime/Dragon Ball Z HD/boladedracz-2/BDZ 290 - Vet aquí l'Ub! Té  anys i és la reencarnació del monstre Bu! .mp4
+  bdz291: &bdz291 /anime/Dragon Ball Z HD/boladedracz-2/BDZ 291 - En Son Goku té un gran somni i un cop més ho deixa tot i se'n va!.mp4
+  gt101: &gt101 /anime/Dragon Ball GT/Season1/DBGT_S1E01.mkv
+  gt232: &gt232 /anime/Dragon Ball GT/Season2/DBGT_S2E32.mkv
+  gt233: &gt233 /anime/Dragon Ball GT/Season2/DBGT_S2E33.mkv
+  episode286: &episode286 /anime/Dragon Ball Z HD/boladedracz-2/BDZ 286 Bon vent, monstre Bu! L'últim desig de les Boles de Drac!..mp4
+version: 2
+
+amv_name : Now
+
+minutes:
+  - 00:00 - - 
+  - 00:01.50 - 
+  - 00:29 - - 
+  - 00:37 - - 
+  - 01:04 - - 
+  - 01:26 - - 
+  - 01:37 - - 
+  
+
+audio:
+  #path: "/music/genkidama-theme/genkidama-theme-laquemasmegusta.mp3"
+  path: "/music/GokuProject/genkidama-theme/genkidama-theme-laquemasmegusta.mp3"
+  start: "00:00"
+  end: "01:37"
+
+sections:
+  - name: Section 1
+    #disabled:
+    audio:
+      path: "/music/GokuProject/genkidama-theme/genkidama-theme-laquemasmegusta.mp3"
+      start: "00:00"
+      end: "00:01.50"
+    clips:
+      - name: Section 1
+        path: /anime/Dragon Ball Z HD/boladedracz-2/BDZ 286 Bon vent, monstre Bu! L'últim desig de les Boles de Drac!..mp4
+        start: "07:54"
+        end: "07:56"
+        last: 1.5
+
+  - name: Section 2
+    #disabled:
+    audio:
+      path: "/music/GokuProject/genkidama-theme/genkidama-theme-laquemasmegusta.mp3"
+      start: "00:01.50"
+      end: "00:30.00"
+    clips:
+      - name: Section 2 0
+        path: /anime/Dragon Ball Z HD/boladedracz-2/BDZ 286 Bon vent, monstre Bu! L'últim desig de les Boles de Drac!..mp4
+        start: "07:36"
+        #start: "07:37.10"
+        end: "07:49"
+        last: 3.5
+      - name: Section 2 1
+        path: /anime/Dragon Ball Z HD/boladedracz-2/BDZ 286 Bon vent, monstre Bu! L'últim desig de les Boles de Drac!..mp4
+        start: "07:57"
+        end: "08:04"
+        last: 3.5
+      - name: Section 2 2
+        path: /anime/Dragon Ball Z HD/boladedracz-2/BDZ 286 Bon vent, monstre Bu! L'últim desig de les Boles de Drac!..mp4
+        start: "08:05"
+        end: "08:42"
+        end: "08:44"
+        last: 9
+
+      - name: Section 2 3
+        path: /anime/Dragon Ball Z HD/boladedracz-2/BDZ 286 Bon vent, monstre Bu! L'últim desig de les Boles de Drac!..mp4
+        start: "11:19"
+        end: "11:25"
+        last: 3
+      - name: Section 2 4
+        path: /anime/Dragon Ball Z HD/boladedracz-2/BDZ 286 Bon vent, monstre Bu! L'últim desig de les Boles de Drac!..mp4
+        start: "12:13"
+        start: "12:32"
+        end: "12:57"
+        end: "12:58"
+        last: 3.5
+      - name: Section 2 5
+        path: /anime/Dragon Ball Z HD/boladedracz-2/BDZ 286 Bon vent, monstre Bu! L'últim desig de les Boles de Drac!..mp4
+        start: "14:50"
+        start: "15:07"
+        end: "15:50"
+        end: "15:43"
+        last: 2.5
+      - name: Section 2 6
+        path: /anime/Dragon Ball Z HD/boladedracz-2/BDZ 286 Bon vent, monstre Bu! L'últim desig de les Boles de Drac!..mp4
+        start: "16:26"
+        end: "17:30"
+        last: 3.5
+
+  - name: Section 3 Transiciones
+    audio:
+      path: "/music/GokuProject/genkidama-theme/genkidama-theme-laquemasmegusta.mp3"
+      start: "00:30.00"
+      end: "00:37.00"
+    clips:
+      - name: Fondo
+        path: *episode286
+        start: "17:50.00"
+        end: "18:10"
+        last: 7
+        options:
+          set_opacity: 0.6
+      - name: Transicion 1
+        path: *episode286
+        start: "02:04"
+        end: "02:05"
+        last: 0.30
+        options:
+          set_start: 0.360
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+      - name: Transicion 2
+        path: *episode286
+        start: "02:05.50"
+        end: "02:06.50"
+        last: 0.30
+        options:
+          set_start: 0.693
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+      - name: Transicion 3
+        path: *episode286
+        start: "02:07.50"
+        end: "02:08.50"
+        last: 0.30
+        options:
+          set_start: 1.027
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+      - name: Transicion 4
+        path: *episode286
+        start: "02:09.00"
+        end: "02:10.00"
+        last: 0.30
+        options:
+          set_start: 1.360
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+      - name: Transicion 5
+        path: *episode286
+        start: "02:12.00"
+        end: "02:13.00"
+        last: 0.30
+        options:
+          set_start: 1.693
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+      - name: Transicion 6
+        path: *episode286
+        start: "02:18.00"
+        end: "02:19.00"
+        last: 0.30
+        options:
+          set_start: 2.027
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+      - name: Transicion 7
+        path: *episode286
+        start: "02:22.00"
+        end: "02:23.00"
+        last: 0.30
+        options:
+          set_start: 2.360
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+      - name: Transicion 8
+        path: *episode286
+        start: "02:23.00"
+        end: "02:25.00"
+        last: 0.30
+        options:
+          set_start: 2.693
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+      - name: Transicion 9
+        path: *episode286
+        start: "02:28.00"
+        end: "02:29.00"
+        last: 0.30
+        options:
+          set_start: 3.027
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+      - name: Transicion 10
+        path: *episode286
+        start: "10:22.00"
+        end: "10:23.00"
+        last: 0.30
+        options:
+          set_start: 3.360
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+      - name: Transicion 11
+        path: *episode286
+        start: "10:26.50"
+        end: "10:29.50"
+        last: 0.30
+        options:
+          set_start: 3.693
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+      - name: Transicion 12
+        path: *episode286
+        start: "10:39.50"
+        end: "10:40.50"
+        last: 0.30
+        options:
+          set_start: 4.027
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+      - name: Transicion 13
+        path: *episode286
+        start: "10:54.50"
+        end: "10:55.50"
+        last: 0.30
+        options:
+          set_start: 4.360
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+      - name: Transicion 14
+        path: *episode286
+        start: "18:23.50"
+        end: "18:24.50"
+        last: 0.30
+        options:
+          set_start: 4.693
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+      - name: Transicion 15
+        path: *episode286
+        start: "18:26.00"
+        end: "18:27.50"
+        last: 0.30
+        options:
+          set_start: 5.027
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+      - name: Transicion 16
+        path: *episode286
+        start: "18:25.90"
+        end: "18:26.90"
+        last: 0.30
+        options:
+          set_start: 5.360
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+      - name: Transicion 17
+        path: *episode286
+        start: "18:32.50"
+        end: "18:33.50"
+        last: 0.30
+        options:
+          set_start: 5.693
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+      - name: Transicion 18
+        path: *episode286
+        start: "18:29.50"
+        end: "18:30.50"
+        last: 0.30
+        options:
+          set_start: 6.027
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+      - name: Transicion 19
+        path: *episode286
+        start: "18:35.50"
+        end: "18:37.50"
+        last: 0.30
+        options:
+          set_start: 6.360
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+      - name: Transicion 20
+        path: *episode286
+        start: "18:39.50"
+        end: "18:40.50"
+        last: 0.30
+        options:
+          set_start: 6.693
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+
+
+  - name: Section 4
+    audio:
+      path: "/music/GokuProject/genkidama-theme/genkidama-theme-laquemasmegusta.mp3"
+      start: "00:37.00"
+      end: "01:04.00"
+    clips:
+      - name: Section 4 0
+        path: /anime/Dragon Ball Z HD/boladedracz-2/BDZ 286 Bon vent, monstre Bu! L'últim desig de les Boles de Drac!..mp4
+        start: "18:49"
+        start: "18:57"
+        end: "20:13"
+        end: "19:08"
+        last: 27
+
+  - name: Section 5
+    disabled: true
+    audio:
+      path: "/music/GokuProject/genkidama-theme/genkidama-theme-laquemasmegusta.mp3"
+      start: "01:04.00"
+      end: "01:26.00"
+    clips:
+      - name: Section 5 0
+        path: /anime/Dragon Ball Z HD/boladedracz-2/BDZ 286 Bon vent, monstre Bu! L'últim desig de les Boles de Drac!..mp4
+        start: "20:08"
+        end: "20:38"
+        last: 16.933333
+      - name: Section 5 1
+        path: /anime/Dragon Ball Z HD/boladedracz-2/BDZ 286 Bon vent, monstre Bu! L'últim desig de les Boles de Drac!..mp4
+        start: "20:45.50"
+        end: "20:54"
+        last: 5.066667
+
+      # Superposiciones cada 1.00 s desde el segundo 1.90 de la sección.
+      - name: bdz290 19-45
+        path: *bdz290
+        start: "19:43.50"
+        end: "19:45.50"
+        last: 1.00
+        options:
+          set_start: 1.90
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+      - name: bdz290 20-56
+        path: *bdz290
+        start: "20:54.50"
+        end: "20:56.50"
+        last: 1.00
+        options:
+          set_start: 2.90
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+      - name: bdz291 04-12
+        path: *bdz291
+        start: "04:10.50"
+        end: "04:12.50"
+        last: 1.00
+        options:
+          set_start: 3.90
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+      - name: bdz291 05-38
+        path: *bdz291
+        start: "05:36.50"
+        end: "05:38.50"
+        last: 1.00
+        options:
+          set_start: 4.90
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+      - name: bdz291 06-21
+        path: *bdz291
+        start: "06:18.00"
+        end: "06:21.80"
+        last: 1.00
+        options:
+          set_start: 5.90
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+      - name: bdz291 07-23
+        path: *bdz291
+        start: "07:21.00"
+        end: "07:23.70"
+        last: 1.00
+        options:
+          set_start: 6.90
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+      - name: gt101 02-22
+        path: *gt101
+        start: "02:20.50"
+        end: "02:23.50"
+        last: 1.00
+        options:
+          set_start: 7.90
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+      - name: gt101 04-50
+        path: *gt101
+        start: "04:48.50"
+        end: "04:50.50"
+        last: 1.00
+        options:
+          set_start: 8.90
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+      - name: gt232 20-23
+        path: *gt232
+        start: "20:21.50"
+        end: "20:24.50"
+        last: 1.00
+        options:
+          set_start: 9.90
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+      - name: gt233 06-59
+        path: *gt233
+        start: "06:57.50"
+        end: "06:59.50"
+        last: 1.00
+        options:
+          set_start: 10.90
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+      - name: gt233 08-42
+        path: *gt233
+        start: "08:40.50"
+        end: "08:42.50"
+        last: 1.00
+        options:
+          set_start: 11.90
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067
+
+
+  - name: Section 5 Beat
+    disabled: false
+    audio:
+      path: "/music/GokuProject/genkidama-theme/genkidama-theme-laquemasmegusta.mp3"
+      start: "01:04.00"
+      end: "01:26.00"
+    clips:
+      - name: Recuerdos
+        type: beat
+        last: 16.933333
+        background:
+          path: *episode286
+          start: "20:08"
+          end: "20:38"
+        scale: 0.42
+        seed: 1
+        playback: fit
+        frecuency:
+          start: "00:01.90"
+          end: "00:13.90"
+          value: "00:01.00"
+        duration: 1.00
+        clips:
+          - path: *bdz290
+            start: "19:43.50"
+            end: "19:45.50"
+          - path: *bdz290
+            start: "20:54.50"
+            end: "20:56.50"
+          - path: *bdz291
+            start: "04:10.50"
+            end: "04:12.50"
+          - path: *bdz291
+            start: "05:36.50"
+            end: "05:38.50"
+          - path: *bdz291
+            start: "06:18.00"
+            end: "06:21.80"
+          - path: *bdz291
+            start: "06:21.30"
+            end: "06:21.80"
+          - path: *bdz291
+            start: "07:22.00"
+            end: "07:23.70"
+          - path: *bdz291
+            start: "20:57.50"
+            end: "20:59.50"
+          - path: *gt101
+            start: "02:21.90"
+            end: "02:23.50"
+          - path: *gt101
+            start: "04:48.50"
+            end: "04:50.00"
+          - path: *gt232
+            start: "20:22.50"
+            end: "20:24.50"
+          - path: *gt233
+            start: "06:57.50"
+            end: "06:59.50"
+          - path: *gt233
+            start: "08:40.50"
+            end: "08:42.50"
+      - name: Section 5 1
+        path: *episode286
+        start: "20:45.50"
+        end: "20:54"
+        last: 5.066667
+
+  - name: Section 6
+    audio:
+      path: "/music/GokuProject/genkidama-theme/genkidama-theme-laquemasmegusta.mp3"
+      start: "01:26.00"
+      end: "01:37.00"
+    clips:
+      - name: Fondo limpio
+        path: *episode286
+        start: "20:55"
+        end: "21:13.909091"
+        last: 8
+      - name: Fondo final
+        path: *episode286
+        start: "21:13.909091"
+        end: "21:21"
+        last: 3
+        options:
+          set_opacity: 0.6
+      - name: Final BDZ 291
+        path: *bdz291
+        start: "22:10"
+        end: "22:14"
+        last: 3
+        options:
+          set_start: 8
+          set_opacity: 0.4
+          fadein: 0.067
+          fadeout: 0.067

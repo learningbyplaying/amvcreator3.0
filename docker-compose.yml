@@ -1,0 +1,26 @@
+# docker-compose.yml
+
+#version: '3'
+
+services:
+  web:
+    build: .
+    command: sleep infinity
+    environment:
+      MAX_WORKERS: "${MAX_WORKERS:-5}"
+
+    volumes:
+      - ./app:/app
+      - ./projects:/projects
+      - ./data:/data
+      - ${ANIME_PATH}:/anime
+      - ${MUSIC_PATH}:/music
+      - ${SERIES_PATH}:/serie
+      
+      #- /mnt/c/Users/34692/Downloads/Animes:/anime
+      #- /mnt/c/Users/34692/Downloads/Music:/music
+      #- /mnt/c/Users/34692/Downloads/Series:/serie
+
+    ports:
+      - 8008:8000
+      - 8501:8501
