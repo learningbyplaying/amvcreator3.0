@@ -123,6 +123,18 @@ class RenderTest(unittest.TestCase):
         for n, value in [(7, 255), (22, 128), (35, 0)]:
             self.assertAlmostEqual(pixels[n], value, delta=5)
 
+        # The same insert spans the cut from black to gray at t=1.
+        self.project.sections[0].clips = [create_clip(dict(
+            type="beat", scale=1, background=[part(0, 1), part(8, 9)],
+            clips=[part(7, 8)], frecuency=dict(start=0.5, value=2), duration=1))]
+        self.build()
+        pixels = subprocess.check_output([
+            "ffmpeg", "-v", "error", "-i", str(self.folder / "all_sections.mp4"),
+            "-vf", "scale=1:1", "-f", "rawvideo", "-pix_fmt", "gray", "-"])
+        self.assertEqual(len(pixels), 60)
+        for n, value in [(7, 0), (29, 255), (30, 255), (52, 128)]:
+            self.assertAlmostEqual(pixels[n], value, delta=5)
+
     def test_transitions(self):
         source = self.folder / "layers.mp4"
         subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i",

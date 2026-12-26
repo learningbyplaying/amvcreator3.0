@@ -451,7 +451,7 @@ sections:
 
 
   - name: Section 5 Beat
-    disabled: false
+    disabled: true
     audio:
       path: "/music/GokuProject/genkidama-theme/genkidama-theme-laquemasmegusta.mp3"
       start: "01:04.00"
@@ -473,42 +473,55 @@ sections:
           value: "00:01.00"
         duration: 1.00
         clips:
+          # 01_beat | BDZ 290 | origen 19:43.50 - 19:45.50 | seccion 00:01.90 - 00:02.90
           - path: *bdz290
             start: "19:43.50"
             end: "19:45.50"
+          # 02_beat | BDZ 290 | origen 20:54.50 - 20:56.50 | seccion 00:02.90 - 00:03.90
           - path: *bdz290
             start: "20:54.50"
             end: "20:56.50"
+          # 03_beat | BDZ 291 | origen 04:10.50 - 04:12.50 | seccion 00:03.90 - 00:04.90
           - path: *bdz291
             start: "04:10.50"
             end: "04:12.50"
+          # 04_beat | BDZ 291 | origen 05:36.50 - 05:38.50 | seccion 00:04.90 - 00:05.90
           - path: *bdz291
             start: "05:36.50"
             end: "05:38.50"
+          # 05_beat | BDZ 291 | origen 06:18.00 - 06:21.80 | seccion 00:05.90 - 00:06.90
           - path: *bdz291
             start: "06:18.00"
             end: "06:21.80"
+          # 06_beat | BDZ 291 | origen 06:21.30 - 06:21.80 | seccion 00:06.90 - 00:07.90
           - path: *bdz291
-            start: "06:21.30"
+            start: "06:21.50"
             end: "06:21.80"
+          # 07_beat | BDZ 291 | origen 07:22.00 - 07:23.70 | seccion 00:07.90 - 00:08.90
           - path: *bdz291
             start: "07:22.00"
             end: "07:23.70"
+          # 08_beat | BDZ 291 | origen 20:57.50 - 20:59.50 | seccion 00:08.90 - 00:09.90
           - path: *bdz291
             start: "20:57.50"
             end: "20:59.50"
+          # 09_beat | DBGT S1E01 | origen 02:21.90 - 02:23.50 | seccion 00:09.90 - 00:10.90
           - path: *gt101
             start: "02:21.90"
             end: "02:23.50"
+          # 10_beat | DBGT S1E01 | origen 04:48.50 - 04:50.00 | seccion 00:10.90 - 00:11.90
           - path: *gt101
             start: "04:48.50"
             end: "04:50.00"
+          # 11_beat | DBGT S2E32 | origen 20:22.50 - 20:24.50 | seccion 00:11.90 - 00:12.90
           - path: *gt232
             start: "20:22.50"
             end: "20:24.50"
+          # 12_beat | DBGT S2E33 | origen 06:57.50 - 06:59.50 | seccion 00:12.90 - 00:13.90
           - path: *gt233
             start: "06:57.50"
             end: "06:59.50"
+          # 13_beat | DBGT S2E33 | origen 08:40.50 - 08:42.50 | seccion 00:13.90 - 00:14.90
           - path: *gt233
             start: "08:40.50"
             end: "08:42.50"
@@ -518,6 +531,86 @@ sections:
         end: "20:54"
         last: 5.066667
 
+  - name: Section 5 Beat 183
+    disabled: false
+    audio:
+      path: "/music/GokuProject/genkidama-theme/genkidama-theme-laquemasmegusta.mp3"
+      start: "01:04.00"
+      end: "01:26.00"
+    clips:
+      - name: Recuerdos
+        type: beat
+        last: 22
+        background:
+          - path: *episode286
+            start: "20:08"
+            end: "20:38"
+            last: 16.933333
+          - path: *episode286
+            start: "20:45.50"
+            end: "20:54"
+            last: 5.066667
+        scale: 0.42
+        seed: 1
+        playback: fit
+        frecuency:
+          start: "00:01.90"
+          end: "00:22.00"
+          value: "00:01.83"
+        duration: 1.83
+        clips:
+          # 01_beat | BDZ 290 | origen 19:43.50 - 19:45.50 | seccion 00:01.90 - 00:03.73
+          - path: *bdz290
+            start: "19:43.50"
+            end: "19:45.50"
+          # 02_beat | BDZ 290 | origen 20:54.50 - 20:56.50 | seccion 00:03.73 - 00:05.56
+          - path: *bdz290
+            start: "20:54.50"
+            end: "20:56.50"
+          # 03_beat | BDZ 291 | origen 04:10.50 - 04:12.50 | seccion 00:05.56 - 00:07.39
+          - path: *bdz291
+            start: "04:10.50"
+            end: "04:12.50"
+          # 04_beat | BDZ 291 | origen 05:36.50 - 05:38.50 | seccion 00:07.39 - 00:09.22
+          - path: *bdz291
+            start: "05:36.50"
+            end: "05:38.50"
+          # 05_beat | BDZ 291 | origen 06:18.00 - 06:21.80 | seccion 00:09.22 - 00:11.05
+          - path: *bdz291
+            start: "06:18.00"
+            end: "06:21.80"
+          # 06_beat | BDZ 291 | origen 06:21.30 - 06:21.80 | seccion 00:11.05 - 00:12.88
+          - path: *bdz291
+            start: "06:21.30"
+            end: "06:21.80"
+          # 07_beat | BDZ 291 | origen 07:22.00 - 07:23.70 | seccion 00:12.88 - 00:14.71
+          - path: *bdz291
+            start: "07:22.00"
+            end: "07:23.70"
+          # 08_beat | BDZ 291 | origen 20:57.50 - 20:59.50 | seccion 00:14.71 - 00:16.54
+          - path: *bdz291
+            start: "20:57.50"
+            end: "20:59.50"
+          # 09_beat | DBGT S1E01 | origen 02:21.90 - 02:23.50 | seccion 00:16.54 - 00:18.37
+          - path: *gt101
+            start: "02:21.90"
+            end: "02:23.50"
+          # 10_beat | DBGT S1E01 | origen 04:48.50 - 04:50.00 | seccion 00:18.37 - 00:20.20
+          - path: *gt101
+            start: "04:48.50"
+            end: "04:50.00"
+          # 11_beat | DBGT S2E32 | origen 20:22.50 - 20:24.50 | seccion 00:20.20 - 00:22.00
+          - path: *gt232
+            start: "20:22.50"
+            end: "20:24.50"
+          # 12_beat | DBGT S2E33 | origen 06:57.50 - 06:59.50 | fuera del montaje
+          - path: *gt233
+            start: "06:57.50"
+            end: "06:59.50"
+          # 13_beat | DBGT S2E33 | origen 08:40.50 - 08:42.50 | fuera del montaje
+          - path: *gt233
+            start: "08:40.50"
+            end: "08:42.50"
   - name: Section 6
     audio:
       path: "/music/GokuProject/genkidama-theme/genkidama-theme-laquemasmegusta.mp3"

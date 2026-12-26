@@ -1,4 +1,6 @@
 import re
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from concurrent.futures import ThreadPoolExecutor
 from domain.clip import Clip
 from domain.beat_clip import BeatClip
@@ -16,9 +18,26 @@ def slug(name):
     return re.sub(r"[^\w-]+", "_", name.lower()).strip("_") or "untitled"
 
 
+def render_background(cache, clip_dir, beat):
+    parts, keys = [], []
+    with TemporaryDirectory(dir=cache.root) as tmp:
+        for i, part in enumerate(beat.background):
+            fx, key = render_clip(cache, Path(tmp) / str(i), part)
+            parts.append((fx, part.last))
+            keys.append(key)
+    key = signature("beat-background-v1", keys)
+    source = cache.build(clip_dir / "source.mp4", key, [
+        *CONCAT, "-map", "0:v:0", "-map", "0:a:0?", "-c:v", "copy",
+        "-af", "asetpts=N/SR/TB,apad", "-t", str(beat.background_duration),
+        *AUDIO_CODEC], playlist(parts))
+    return render_beat(cache, clip_dir, beat, source, key)
+
+
 def render_clip(cache, clip_dir, clip, trim=False):
     beat = clip if isinstance(clip, BeatClip) else None
     if beat:
+        if isinstance(beat.background, list):
+            return render_background(cache, clip_dir, beat)
         clip = beat.background
     source_key = signature("source-v1", media_key(clip), VIDEO, AUDIO_CODEC)
     source = cache.build(clip_dir / "source.mp4", source_key, [

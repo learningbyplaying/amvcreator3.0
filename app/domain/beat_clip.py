@@ -7,7 +7,7 @@ from .fragment import Fragment, seconds
 
 @dataclass
 class BeatClip:
-    background: Clip
+    background: Clip | list[Clip]
     clips: list[Fragment]
     frecuency: dict
     duration: float = 0.1
@@ -24,7 +24,10 @@ class BeatClip:
         self.seed = int(self.seed)
         if not 0 < self.scale <= 1:
             raise ValueError("scale debe estar entre 0 (excluido) y 1")
-        self.last = self.background.last if self.last is None else seconds(self.last)
+        if not self.background:
+            raise ValueError("BeatClip necesita un fondo")
+        base = self.background_duration if isinstance(self.background, list) else self.background.last
+        self.last = base if self.last is None else seconds(self.last)
         self.duration = seconds(self.duration)
         self.start = seconds(self.frecuency.get("start", 0))
         self.end = min(self.last, seconds(self.frecuency.get("end", self.last)))
@@ -33,6 +36,12 @@ class BeatClip:
             raise ValueError("BeatClip necesita clips y un intervalo válido")
         if not 1 / 30 <= self.duration <= self.interval:
             raise ValueError("duration debe ocupar al menos un fotograma y no superar frecuency.value")
+
+    @property
+    def background_duration(self):
+        if isinstance(self.background, list):
+            return sum(part.last for part in self.background)
+        return self.background.duration
 
     def flashes(self):
         # Frame ranges are half-open. The background keeps its own clock.

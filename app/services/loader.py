@@ -13,7 +13,8 @@ def create_clip(data):
     if kind == "normal":
         return Clip(**fields)
     if kind == "beat":
-        fields["background"] = Clip(**fields["background"])
+        bg = fields["background"]
+        fields["background"] = [Clip(**part) for part in bg] if isinstance(bg, list) else Clip(**bg)
         fields["clips"] = [Fragment(**part) for part in fields["clips"]]
         return BeatClip(**fields)
     raise ValueError(f"Tipo de clip desconocido: {kind}")

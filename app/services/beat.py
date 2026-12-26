@@ -12,7 +12,7 @@ def render_beat(cache, directory, beat, source, source_key):
         key = signature("beat-fit-v1", key)
     args = ["-i", str(source)]
     filters = [
-        f"[0:v]settb=AVTB,setpts=(PTS-STARTPTS)*{beat.last / beat.background.duration},"
+        f"[0:v]settb=AVTB,setpts=(PTS-STARTPTS)*{beat.last / beat.background_duration},"
         f"fps=30,tpad=stop_mode=clone:stop_duration={beat.last},"
         f"trim=end={beat.last},setsar=1[base]"
     ]
@@ -46,6 +46,6 @@ def render_beat(cache, directory, beat, source, source_key):
                            f"enable='between(n,{first},{stop-1})'[out{tag}]")
             base = f"out{tag}"
     args.extend(["-filter_complex", ";".join(filters), "-map", f"[{base}]", "-map", "0:a:0?",
-                 "-af", f"{tempo(beat.background.duration / beat.last)},atrim=duration={beat.last}",
+                 "-af", f"{tempo(beat.background_duration / beat.last)},atrim=duration={beat.last}",
                  *VIDEO, *AUDIO_CODEC])
     return cache.build(directory / "fx.mp4", key, args), key
