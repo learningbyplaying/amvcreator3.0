@@ -3,19 +3,36 @@ from pathlib import Path
 import yaml
 
 from domain import Audio, Clip, Project, Section
-from domain.beat_clip import BeatClip
-from domain.fragment import Fragment
+from domain.beat_clip import BeatClip, BeatInsert
+from .presentations import STYLES
+from domain.visualizer import VisualizerClip
 
 
 def create_clip(data):
     fields = dict(data)
     kind = fields.pop("type", "normal")
+    if kind == "visualizer":
+        if {"path", "start", "end"} & fields.keys():
+            if "audio" in fields or not {"path", "start", "end"} <= fields.keys():
+                raise ValueError("Indica path, start y end juntos y sin audio anidado")
+            fields["audio"] = {key: fields.pop(key) for key in ("path", "start", "end")}
+        if "audio" in fields:
+            fields["audio"] = Audio(**fields["audio"])
+        return VisualizerClip(**fields)
     if kind == "normal":
         return Clip(**fields)
     if kind == "beat":
         bg = fields["background"]
-        fields["background"] = [Clip(**part) for part in bg] if isinstance(bg, list) else Clip(**bg)
-        fields["clips"] = [Fragment(**part) for part in fields["clips"]]
+        if isinstance(bg, list):
+            fields["background"] = [Clip(**part) for part in bg]
+        elif bg.get("type") == "visualizer":
+            fields["background"] = create_clip(bg)
+        else:
+            fields["background"] = Clip(**bg)
+        fields["clips"] = [BeatInsert(**part) for part in fields["clips"]]
+        style = fields.get("presentation", "static")
+        if style != "static" and style not in STYLES:
+            raise ValueError(f"presentation desconocida: {style}. Usa static, {', '.join(STYLES)}")
         return BeatClip(**fields)
     raise ValueError(f"Tipo de clip desconocido: {kind}")
 

@@ -200,6 +200,19 @@ sections:
         self.assertEqual(self.build(), [])
         self.assertFalse(other_dir.exists())
 
+    def test_manual_beat_timing(self):
+        source = str(self.fixture())
+        part = dict(path=source, start=0, end=1)
+        beat = create_clip(dict(type="beat", background=part, playback="fit",
+                                clips=[dict(part, set_start="0.1", last="0.8", x=0),
+                                       dict(part, set_start="0.6", last="0.3", x=1)]))
+        self.assertEqual(list(beat.flashes()), [(0, 3, 27), (1, 18, 27)])
+        self.project = Project("test", [Section("manual", [beat], None)], None)
+        self.build()
+        self.assertEqual(self.build(), [])
+        beat.clips[0].x = .2
+        self.assertEqual(self.build(), ["fx.mp4", "combined.mp4", "all_sections.mp4"])
+
     def test_incremental_render(self):
         source = self.fixture()
         path = self.folder / "test.yml"

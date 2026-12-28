@@ -12,7 +12,7 @@ ENV PYTHONDONTWRITEBYTECODE 1
 ENV PYTHONUNBUFFERED 1
 
 RUN apt update && apt install nano -y
-RUN apt-get install ffmpeg -y
+RUN apt-get install ffmpeg libcairo2 -y
 
 # install dependencies
 COPY requirements.txt .

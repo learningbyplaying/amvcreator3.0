@@ -1,0 +1,844 @@
+name: tapionocarina
+sources:
+  tapion: &tapion /anime/Dragon Ball Z HD/OVAs/Dragon_Ball_Z_S00E15. Dragon Ball Z El ataque del dragón.mkv
+
+minutes:
+  - 00:00 - Visualizer1 - acto0 gohan y videl se lucen - 00:55 - 02:20
+  - 00:14 - BeatClips - Leyenda de Tapion - 03:21 - 06:11
+  - 00:37 - Waveform - Tapion búsqueda - 06:48 - 09:04
+
+  - 00:40 - Particles - Tapion despierta - 10:06 - 11:22
+  - 01:06 - Particles - Tapion problems - 11:36 - 14:31
+  - 01:34 - Energy Sphere - Gohan and videl vs Hildegarn - 14:40 - 18:37
+  - 01:36 - Tunnel - Trunks and Tapion - 18:53 - 24:02
+  - 01:57 - Oscilloscope - - Tapion history - 24:45 - 26:21
+  - 02:04 - Milkdrop - - Bulma - 26:33 - 30:53
+  - 02:30 - Break - 31:00 - 33:51
+  - 02:51 -  - Lucha -  34:40 - 43:04
+  - 02:59 -  - Ataque del dragon - 45:00 - 47:04
+  - 03:13 - 
+
+
+audio:
+  path: &music /music/GokuProject/tapionmusicbox/TranceTechTapionOcarina.mp3
+  start: "00:00"
+  end: "03:13"
+
+# presentation: static, random, filmstrip, orbit, stairs, vapor, rain, explosion,
+# tunnel, scattered_cards, spiral, constellation, carousel, gravity
+# duration fija la duración de cada aparición y sustituye los last individuales.
+# Si la quitas, cada beat recupera su last.
+sections:
+  - name: Intro
+    # Pulso estimado por graves: 0.4304 s/golpe (~139.4 BPM) | 4 golpes: 1.722 s
+    audio:
+      path: *music
+      start: "00:00"
+      end: "00:14"
+    clips:
+      - name: Ocarina
+        type: beat
+        background:
+          type: visualizer
+          style: waveform
+          path: *music
+          start: "00:00"
+          end: "00:14"
+        scale: 0.44
+        presentation: filmstrip
+        duration: 1.7216
+        playback: fit
+        # Inicio 0.249 s | intervalo 0.4304 s | estimado
+        clips:
+          # Grupo 1
+          - {path: *tapion, start: "00:55.00", end: "00:57.00", set_start: 0.2490, last: 1.7216, x: 0.035, y: 0.06} # 01_beat
+          - {path: *tapion, start: "00:58.61", end: "01:00.61", set_start: 0.6794, last: 1.2912, x: 0.965, y: 0.94} # 02_beat
+          - {path: *tapion, start: "01:02.22", end: "01:04.22", set_start: 1.1098, last: 0.8608, x: 0.965, y: 0.06} # 03_beat
+          - {path: *tapion, start: "01:02.22", end: "01:04.22", set_start: 1.5402, last: 0.4304, x: 0.035, y: 0.94} # 04_beat
+          # Grupo 2
+          - {path: *tapion, start: "01:05.83", end: "01:07.83", set_start: 1.9706, last: 1.7216, x: 0.965, y: 0.94} # 05_beat
+          - {path: *tapion, start: "01:09.43", end: "01:11.43", set_start: 2.4010, last: 1.2912, x: 0.965, y: 0.06} # 06_beat
+          - {path: *tapion, start: "01:13.04", end: "01:15.04", set_start: 2.8314, last: 0.8608, x: 0.035, y: 0.94} # 07_beat
+          - {path: *tapion, start: "01:13.04", end: "01:15.04", set_start: 3.2618, last: 0.4304, x: 0.035, y: 0.06} # 08_beat
+          # Grupo 3
+          - {path: *tapion, start: "01:16.65", end: "01:18.65", set_start: 3.6922, last: 1.7216, x: 0.965, y: 0.06} # 09_beat
+          - {path: *tapion, start: "01:20.26", end: "01:22.26", set_start: 4.1226, last: 1.2912, x: 0.035, y: 0.94} # 10_beat
+          - {path: *tapion, start: "01:23.87", end: "01:25.87", set_start: 4.5530, last: 0.8608, x: 0.035, y: 0.06} # 11_beat
+          - {path: *tapion, start: "01:23.87", end: "01:25.87", set_start: 4.9834, last: 0.4304, x: 0.965, y: 0.94} # 12_beat
+          # Grupo 4
+          - {path: *tapion, start: "01:27.48", end: "01:29.48", set_start: 5.4138, last: 1.7216, x: 0.035, y: 0.94} # 13_beat
+          - {path: *tapion, start: "01:31.09", end: "01:33.09", set_start: 5.8442, last: 1.2912, x: 0.035, y: 0.06} # 14_beat
+          - {path: *tapion, start: "01:34.70", end: "01:36.70", set_start: 6.2746, last: 0.8608, x: 0.965, y: 0.94} # 15_beat
+          - {path: *tapion, start: "01:34.70", end: "01:36.70", set_start: 6.7050, last: 0.4304, x: 0.965, y: 0.06} # 16_beat
+          # Grupo 5
+          - {path: *tapion, start: "01:38.30", end: "01:40.30", set_start: 7.1354, last: 1.7216, x: 0.035, y: 0.06} # 17_beat
+          - {path: *tapion, start: "01:41.91", end: "01:43.91", set_start: 7.5658, last: 1.2912, x: 0.965, y: 0.94} # 18_beat
+          - {path: *tapion, start: "01:45.52", end: "01:47.52", set_start: 7.9962, last: 0.8608, x: 0.965, y: 0.06} # 19_beat
+          - {path: *tapion, start: "01:45.52", end: "01:47.52", set_start: 8.4266, last: 0.4304, x: 0.035, y: 0.94} # 20_beat
+          # Grupo 6
+          - {path: *tapion, start: "01:49.13", end: "01:51.13", set_start: 8.8570, last: 1.7216, x: 0.965, y: 0.94} # 21_beat
+          - {path: *tapion, start: "01:52.74", end: "01:54.74", set_start: 9.2874, last: 1.2912, x: 0.965, y: 0.06} # 22_beat
+          - {path: *tapion, start: "01:56.35", end: "01:58.35", set_start: 9.7178, last: 0.8608, x: 0.035, y: 0.94} # 23_beat
+          - {path: *tapion, start: "01:56.35", end: "01:58.35", set_start: 10.1482, last: 0.4304, x: 0.035, y: 0.06} # 24_beat
+          # Grupo 7
+          - {path: *tapion, start: "01:59.96", end: "02:01.96", set_start: 10.5786, last: 1.7216, x: 0.965, y: 0.06} # 25_beat
+          - {path: *tapion, start: "02:03.57", end: "02:05.57", set_start: 11.0090, last: 1.2912, x: 0.035, y: 0.94} # 26_beat
+          - {path: *tapion, start: "02:07.17", end: "02:09.17", set_start: 11.4394, last: 0.8608, x: 0.035, y: 0.06} # 27_beat
+          - {path: *tapion, start: "02:07.17", end: "02:09.17", set_start: 11.8698, last: 0.4304, x: 0.965, y: 0.94} # 28_beat
+          # Grupo 8
+          - {path: *tapion, start: "02:10.78", end: "02:12.78", set_start: 12.3002, last: 1.6998, x: 0.035, y: 0.94} # 29_beat
+          - {path: *tapion, start: "02:14.39", end: "02:16.39", set_start: 12.7306, last: 1.2694, x: 0.035, y: 0.06} # 30_beat
+          - {path: *tapion, start: "02:18.00", end: "02:20.00", set_start: 13.1610, last: 0.8390, x: 0.965, y: 0.94} # 31_beat
+          - {path: *tapion, start: "02:18.00", end: "02:20.00", set_start: 13.5914, last: 0.4086, x: 0.965, y: 0.06} # 32_beat
+
+  - name: Tapion Beats
+    # Pulso estimado por graves: 0.4310 s/golpe (~139.2 BPM) | 4 golpes: 1.724 s
+    # Montaje: inicio 0.080 s | intervalo 0.415 s | 4 golpes: 1.660 s
+    audio:
+      path: *music
+      start: "00:14"
+      end: "00:37"
+    clips:
+      - name: Recuerdos
+        type: beat
+        background:
+          type: visualizer
+          style: circular
+          path: *music
+          start: "00:14"
+          end: "00:37"
+        scale: 0.50
+        presentation: orbit
+        duration: 1.66
+        playback: fit
+        clips:
+          # Grupo 1
+          - {path: *tapion, start: "03:22", end: "03:24", set_start: 0.080, last: 1.660, x: 0.035, y: 0.06} # 01_beat
+          - {path: *tapion, start: "03:26", end: "03:28", set_start: 0.495, last: 1.245, x: 0.965, y: 0.94} # 02_beat
+          - {path: *tapion, start: "03:30", end: "03:32", set_start: 0.910, last: 0.830, x: 0.965, y: 0.06} # 03_beat
+          - {path: *tapion, start: "03:30", end: "03:32", set_start: 1.325, last: 0.415, x: 0.035, y: 0.94} # 04_beat
+          # Grupo 2
+          - {path: *tapion, start: "03:34", end: "03:36", set_start: 1.740, last: 1.660, x: 0.965, y: 0.94} # 05_beat
+          - {path: *tapion, start: "03:38", end: "03:40", set_start: 2.155, last: 1.245, x: 0.965, y: 0.06} # 06_beat
+          - {path: *tapion, start: "03:42", end: "03:44", set_start: 2.570, last: 0.830, x: 0.035, y: 0.94} # 07_beat
+          - {path: *tapion, start: "03:42", end: "03:44", set_start: 2.985, last: 0.415, x: 0.035, y: 0.06} # 08_beat
+          # Grupo 3
+          - {path: *tapion, start: "03:46", end: "03:48", set_start: 3.400, last: 1.660, x: 0.965, y: 0.06} # 09_beat
+          - {path: *tapion, start: "03:50", end: "03:52", set_start: 3.815, last: 1.245, x: 0.035, y: 0.94} # 10_beat
+          - {path: *tapion, start: "03:54", end: "03:56", set_start: 4.230, last: 0.830, x: 0.035, y: 0.06} # 11_beat
+          - {path: *tapion, start: "03:54", end: "03:56", set_start: 4.645, last: 0.415, x: 0.965, y: 0.94} # 12_beat
+          # Grupo 4
+          - {path: *tapion, start: "03:58", end: "04:00", set_start: 5.060, last: 1.660, x: 0.035, y: 0.94} # 13_beat
+          - {path: *tapion, start: "04:02", end: "04:04", set_start: 5.475, last: 1.245, x: 0.035, y: 0.06} # 14_beat
+          - {path: *tapion, start: "04:06", end: "04:08", set_start: 5.890, last: 0.830, x: 0.965, y: 0.94} # 15_beat
+          - {path: *tapion, start: "04:06", end: "04:08", set_start: 6.305, last: 0.415, x: 0.965, y: 0.06} # 16_beat
+          # Grupo 5
+          - {path: *tapion, start: "04:10", end: "04:12", set_start: 6.720, last: 1.660, x: 0.035, y: 0.06} # 17_beat
+          - {path: *tapion, start: "04:14", end: "04:16", set_start: 7.135, last: 1.245, x: 0.965, y: 0.94} # 18_beat
+          - {path: *tapion, start: "04:18", end: "04:20", set_start: 7.550, last: 0.830, x: 0.965, y: 0.06} # 19_beat
+          - {path: *tapion, start: "04:18", end: "04:20", set_start: 7.965, last: 0.415, x: 0.035, y: 0.94} # 20_beat
+          # Grupo 6
+          - {path: *tapion, start: "04:22", end: "04:24", set_start: 8.380, last: 1.660, x: 0.965, y: 0.94} # 21_beat
+          - {path: *tapion, start: "04:26", end: "04:28", set_start: 8.795, last: 1.245, x: 0.965, y: 0.06} # 22_beat
+          - {path: *tapion, start: "04:30", end: "04:32", set_start: 9.210, last: 0.830, x: 0.035, y: 0.94} # 23_beat
+          - {path: *tapion, start: "04:30", end: "04:32", set_start: 9.625, last: 0.415, x: 0.035, y: 0.06} # 24_beat
+          # Grupo 7
+          - {path: *tapion, start: "04:34", end: "04:36", set_start: 10.040, last: 1.660, x: 0.965, y: 0.06} # 25_beat
+          - {path: *tapion, start: "04:38", end: "04:40", set_start: 10.455, last: 1.245, x: 0.035, y: 0.94} # 26_beat
+          - {path: *tapion, start: "04:42", end: "04:44", set_start: 10.870, last: 0.830, x: 0.035, y: 0.06} # 27_beat
+          - {path: *tapion, start: "04:42", end: "04:44", set_start: 11.285, last: 0.415, x: 0.965, y: 0.94} # 28_beat
+          # Grupo 8
+          - {path: *tapion, start: "04:46", end: "04:48", set_start: 11.700, last: 1.660, x: 0.035, y: 0.94} # 29_beat
+          - {path: *tapion, start: "04:50", end: "04:52", set_start: 12.115, last: 1.245, x: 0.035, y: 0.06} # 30_beat
+          - {path: *tapion, start: "04:54", end: "04:56", set_start: 12.530, last: 0.830, x: 0.965, y: 0.94} # 31_beat
+          - {path: *tapion, start: "04:54", end: "04:56", set_start: 12.945, last: 0.415, x: 0.965, y: 0.06} # 32_beat
+          # Grupo 9
+          - {path: *tapion, start: "04:58", end: "05:00", set_start: 13.360, last: 1.660, x: 0.035, y: 0.06} # 33_beat
+          - {path: *tapion, start: "05:02", end: "05:04", set_start: 13.775, last: 1.245, x: 0.965, y: 0.94} # 34_beat
+          - {path: *tapion, start: "05:06", end: "05:08", set_start: 14.190, last: 0.830, x: 0.965, y: 0.06} # 35_beat
+          - {path: *tapion, start: "05:06", end: "05:08", set_start: 14.605, last: 0.415, x: 0.035, y: 0.94} # 36_beat
+          # Grupo 10
+          - {path: *tapion, start: "05:10", end: "05:12", set_start: 15.020, last: 1.660, x: 0.965, y: 0.94} # 37_beat
+          - {path: *tapion, start: "05:14", end: "05:16", set_start: 15.435, last: 1.245, x: 0.965, y: 0.06} # 38_beat
+          - {path: *tapion, start: "05:18", end: "05:20", set_start: 15.850, last: 0.830, x: 0.035, y: 0.94} # 39_beat
+          - {path: *tapion, start: "05:18", end: "05:20", set_start: 16.265, last: 0.415, x: 0.035, y: 0.06} # 40_beat
+          # Grupo 11
+          - {path: *tapion, start: "05:22", end: "05:24", set_start: 16.680, last: 1.660, x: 0.965, y: 0.06} # 41_beat
+          - {path: *tapion, start: "05:26", end: "05:28", set_start: 17.095, last: 1.245, x: 0.035, y: 0.94} # 42_beat
+          - {path: *tapion, start: "05:30", end: "05:32", set_start: 17.510, last: 0.830, x: 0.035, y: 0.06} # 43_beat
+          - {path: *tapion, start: "05:30", end: "05:32", set_start: 17.925, last: 0.415, x: 0.965, y: 0.94} # 44_beat
+          # Grupo 12
+          - {path: *tapion, start: "05:34", end: "05:36", set_start: 18.340, last: 1.660, x: 0.035, y: 0.94} # 45_beat
+          - {path: *tapion, start: "05:38", end: "05:40", set_start: 18.755, last: 1.245, x: 0.035, y: 0.06} # 46_beat
+          - {path: *tapion, start: "05:42", end: "05:44", set_start: 19.170, last: 0.830, x: 0.965, y: 0.94} # 47_beat
+          - {path: *tapion, start: "05:42", end: "05:44", set_start: 19.585, last: 0.415, x: 0.965, y: 0.06} # 48_beat
+          # Grupo 13
+          - {path: *tapion, start: "05:46", end: "05:48", set_start: 20.000, last: 1.660, x: 0.035, y: 0.06} # 49_beat
+          - {path: *tapion, start: "05:50", end: "05:52", set_start: 20.415, last: 1.245, x: 0.965, y: 0.94} # 50_beat
+          - {path: *tapion, start: "05:54", end: "05:56", set_start: 20.830, last: 0.830, x: 0.965, y: 0.06} # 51_beat
+          - {path: *tapion, start: "05:54", end: "05:56", set_start: 21.245, last: 0.415, x: 0.035, y: 0.94} # 52_beat
+          # Grupo 14
+          - {path: *tapion, start: "05:58", end: "06:00", set_start: 21.660, last: 1.340, x: 0.965, y: 0.94} # 53_beat
+          - {path: *tapion, start: "06:02", end: "06:04", set_start: 22.075, last: 0.925, x: 0.965, y: 0.06} # 54_beat
+          - {path: *tapion, start: "06:06", end: "06:08", set_start: 22.490, last: 0.510, x: 0.035, y: 0.94} # 55_beat
+          - {path: *tapion, start: "06:06", end: "06:08", set_start: 22.905, last: 0.095, x: 0.035, y: 0.06} # 56_beat
+
+  - name: Tapion busqueda
+    # Marcas manuales: 0.33 y 0.74 s | inicio 0.33 s | intervalo 0.41 s | 4 golpes: 1.64 s
+    audio: {path: *music, start: "00:37", end: "00:40"}
+    clips:
+      - name: Recuerdos
+        type: beat
+        background:
+          type: visualizer
+          style: spectrum
+          path: *music
+          start: "00:37"
+          end: "00:40"
+        scale: 0.36
+        presentation: stairs
+        playback: fit
+        # Inicio 0.330 s | intervalo 0.4100 s
+        clips:
+          # Grupo 1
+          - {path: *tapion, start: "06:48.00", end: "06:50.00", set_start: 0.3300, last: 1.6400, x: 0.035, y: 0.06} # 01_beat
+          - {path: *tapion, start: "07:14.80", end: "07:16.80", set_start: 0.7400, last: 1.2300, x: 0.965, y: 0.94} # 02_beat
+          - {path: *tapion, start: "07:41.60", end: "07:43.60", set_start: 1.1500, last: 0.8200, x: 0.965, y: 0.06} # 03_beat
+          - {path: *tapion, start: "07:41.60", end: "07:43.60", set_start: 1.5600, last: 0.4100, x: 0.035, y: 0.94} # 04_beat
+          # Grupo 2
+          - {path: *tapion, start: "08:08.40", end: "08:10.40", set_start: 1.9700, last: 1.0300, x: 0.965, y: 0.94} # 05_beat
+          - {path: *tapion, start: "08:35.20", end: "08:37.20", set_start: 2.3800, last: 0.6200, x: 0.965, y: 0.06} # 06_beat
+          - {path: *tapion, start: "09:02.00", end: "09:04.00", set_start: 2.7900, last: 0.2100, x: 0.035, y: 0.94} # 07_beat
+
+  - name: Tapion despierta
+    audio: {path: *music, start: "00:40", end: "01:06"}
+    clips:
+      - name: Recuerdos
+        type: beat
+        background:
+          type: visualizer
+          style: particles
+          path: *music
+          start: "00:40"
+          end: "01:06"
+        scale: 0.52
+        presentation: vapor
+        duration: 1.7228
+        playback: fit
+        # Inicio 0.350 s | intervalo 0.4307 s | estimado
+        clips:
+          # Grupo 1
+          - {path: *tapion, start: "10:06.00", end: "10:07.60", set_start: 0.3500, last: 1.7228, x: 0.035, y: 0.06} # 01_beat
+          - {path: *tapion, start: "10:07.69", end: "10:09.29", set_start: 0.7807, last: 1.2921, x: 0.965, y: 0.94} # 02_beat
+          - {path: *tapion, start: "10:09.38", end: "10:10.98", set_start: 1.2114, last: 0.8614, x: 0.965, y: 0.06} # 03_beat
+          - {path: *tapion, start: "10:09.38", end: "10:10.98", set_start: 1.6421, last: 0.4307, x: 0.035, y: 0.94} # 04_beat
+          # Grupo 2
+          - {path: *tapion, start: "10:11.07", end: "10:12.67", set_start: 2.0728, last: 1.7228, x: 0.965, y: 0.94} # 05_beat
+          - {path: *tapion, start: "10:12.76", end: "10:14.36", set_start: 2.5035, last: 1.2921, x: 0.965, y: 0.06} # 06_beat
+          - {path: *tapion, start: "10:14.45", end: "10:16.05", set_start: 2.9342, last: 0.8614, x: 0.035, y: 0.94} # 07_beat
+          - {path: *tapion, start: "10:14.45", end: "10:16.05", set_start: 3.3649, last: 0.4307, x: 0.035, y: 0.06} # 08_beat
+          # Grupo 3
+          - {path: *tapion, start: "10:16.15", end: "10:17.75", set_start: 3.7956, last: 1.7228, x: 0.965, y: 0.06} # 09_beat
+          - {path: *tapion, start: "10:17.84", end: "10:19.44", set_start: 4.2263, last: 1.2921, x: 0.035, y: 0.94} # 10_beat
+          - {path: *tapion, start: "10:19.53", end: "10:21.13", set_start: 4.6570, last: 0.8614, x: 0.035, y: 0.06} # 11_beat
+          - {path: *tapion, start: "10:19.53", end: "10:21.13", set_start: 5.0877, last: 0.4307, x: 0.965, y: 0.94} # 12_beat
+          # Grupo 4
+          - {path: *tapion, start: "10:21.22", end: "10:22.82", set_start: 5.5184, last: 1.7228, x: 0.035, y: 0.94} # 13_beat
+          - {path: *tapion, start: "10:22.91", end: "10:24.51", set_start: 5.9491, last: 1.2921, x: 0.035, y: 0.06} # 14_beat
+          - {path: *tapion, start: "10:24.60", end: "10:26.20", set_start: 6.3798, last: 0.8614, x: 0.965, y: 0.94} # 15_beat
+          - {path: *tapion, start: "10:24.60", end: "10:26.20", set_start: 6.8105, last: 0.4307, x: 0.965, y: 0.06} # 16_beat
+          # Grupo 5
+          - {path: *tapion, start: "10:26.29", end: "10:27.89", set_start: 7.2412, last: 1.7228, x: 0.035, y: 0.06} # 17_beat
+          - {path: *tapion, start: "10:27.98", end: "10:29.58", set_start: 7.6719, last: 1.2921, x: 0.965, y: 0.94} # 18_beat
+          - {path: *tapion, start: "10:29.67", end: "10:31.27", set_start: 8.1026, last: 0.8614, x: 0.965, y: 0.06} # 19_beat
+          - {path: *tapion, start: "10:29.67", end: "10:31.27", set_start: 8.5333, last: 0.4307, x: 0.035, y: 0.94} # 20_beat
+          # Grupo 6
+          - {path: *tapion, start: "10:31.36", end: "10:32.96", set_start: 8.9640, last: 1.7228, x: 0.965, y: 0.94} # 21_beat
+          - {path: *tapion, start: "10:33.05", end: "10:34.65", set_start: 9.3947, last: 1.2921, x: 0.965, y: 0.06} # 22_beat
+          - {path: *tapion, start: "10:34.75", end: "10:36.35", set_start: 9.8254, last: 0.8614, x: 0.035, y: 0.94} # 23_beat
+          - {path: *tapion, start: "10:34.75", end: "10:36.35", set_start: 10.2561, last: 0.4307, x: 0.035, y: 0.06} # 24_beat
+          # Grupo 7
+          - {path: *tapion, start: "10:36.44", end: "10:38.04", set_start: 10.6868, last: 1.7228, x: 0.965, y: 0.06} # 25_beat
+          - {path: *tapion, start: "10:38.13", end: "10:39.73", set_start: 11.1175, last: 1.2921, x: 0.035, y: 0.94} # 26_beat
+          - {path: *tapion, start: "10:39.82", end: "10:41.42", set_start: 11.5482, last: 0.8614, x: 0.035, y: 0.06} # 27_beat
+          - {path: *tapion, start: "10:39.82", end: "10:41.42", set_start: 11.9789, last: 0.4307, x: 0.965, y: 0.94} # 28_beat
+          # Grupo 8
+          - {path: *tapion, start: "10:41.51", end: "10:43.11", set_start: 12.4096, last: 1.7228, x: 0.035, y: 0.94} # 29_beat
+          - {path: *tapion, start: "10:43.20", end: "10:44.80", set_start: 12.8403, last: 1.2921, x: 0.035, y: 0.06} # 30_beat
+          - {path: *tapion, start: "10:44.89", end: "10:46.49", set_start: 13.2710, last: 0.8614, x: 0.965, y: 0.94} # 31_beat
+          - {path: *tapion, start: "10:44.89", end: "10:46.49", set_start: 13.7017, last: 0.4307, x: 0.965, y: 0.06} # 32_beat
+          # Grupo 9
+          - {path: *tapion, start: "10:46.58", end: "10:48.18", set_start: 14.1324, last: 1.7228, x: 0.035, y: 0.06} # 33_beat
+          - {path: *tapion, start: "10:48.27", end: "10:49.87", set_start: 14.5631, last: 1.2921, x: 0.965, y: 0.94} # 34_beat
+          - {path: *tapion, start: "10:49.96", end: "10:51.56", set_start: 14.9938, last: 0.8614, x: 0.965, y: 0.06} # 35_beat
+          - {path: *tapion, start: "10:49.96", end: "10:51.56", set_start: 15.4245, last: 0.4307, x: 0.035, y: 0.94} # 36_beat
+          # Grupo 10
+          - {path: *tapion, start: "10:51.65", end: "10:53.25", set_start: 15.8552, last: 1.7228, x: 0.965, y: 0.94} # 37_beat
+          - {path: *tapion, start: "10:53.35", end: "10:54.95", set_start: 16.2859, last: 1.2921, x: 0.965, y: 0.06} # 38_beat
+          - {path: *tapion, start: "10:55.04", end: "10:56.64", set_start: 16.7166, last: 0.8614, x: 0.035, y: 0.94} # 39_beat
+          - {path: *tapion, start: "10:55.04", end: "10:56.64", set_start: 17.1473, last: 0.4307, x: 0.035, y: 0.06} # 40_beat
+          # Grupo 11
+          - {path: *tapion, start: "10:56.73", end: "10:58.33", set_start: 17.5780, last: 1.7228, x: 0.965, y: 0.06} # 41_beat
+          - {path: *tapion, start: "10:58.42", end: "11:00.02", set_start: 18.0087, last: 1.2921, x: 0.035, y: 0.94} # 42_beat
+          - {path: *tapion, start: "11:00.11", end: "11:01.71", set_start: 18.4394, last: 0.8614, x: 0.035, y: 0.06} # 43_beat
+          - {path: *tapion, start: "11:00.11", end: "11:01.71", set_start: 18.8701, last: 0.4307, x: 0.965, y: 0.94} # 44_beat
+          # Grupo 12
+          - {path: *tapion, start: "11:01.80", end: "11:03.40", set_start: 19.3008, last: 1.7228, x: 0.035, y: 0.94} # 45_beat
+          - {path: *tapion, start: "11:03.49", end: "11:05.09", set_start: 19.7315, last: 1.2921, x: 0.035, y: 0.06} # 46_beat
+          - {path: *tapion, start: "11:05.18", end: "11:06.78", set_start: 20.1622, last: 0.8614, x: 0.965, y: 0.94} # 47_beat
+          - {path: *tapion, start: "11:05.18", end: "11:06.78", set_start: 20.5929, last: 0.4307, x: 0.965, y: 0.06} # 48_beat
+          # Grupo 13
+          - {path: *tapion, start: "11:06.87", end: "11:08.47", set_start: 21.0236, last: 1.7228, x: 0.035, y: 0.06} # 49_beat
+          - {path: *tapion, start: "11:08.56", end: "11:10.16", set_start: 21.4543, last: 1.2921, x: 0.965, y: 0.94} # 50_beat
+          - {path: *tapion, start: "11:10.25", end: "11:11.85", set_start: 21.8850, last: 0.8614, x: 0.965, y: 0.06} # 51_beat
+          - {path: *tapion, start: "11:10.25", end: "11:11.85", set_start: 22.3157, last: 0.4307, x: 0.035, y: 0.94} # 52_beat
+          # Grupo 14
+          - {path: *tapion, start: "11:11.95", end: "11:13.55", set_start: 22.7464, last: 1.7228, x: 0.965, y: 0.94} # 53_beat
+          - {path: *tapion, start: "11:13.64", end: "11:15.24", set_start: 23.1771, last: 1.2921, x: 0.965, y: 0.06} # 54_beat
+          - {path: *tapion, start: "11:15.33", end: "11:16.93", set_start: 23.6078, last: 0.8614, x: 0.035, y: 0.94} # 55_beat
+          - {path: *tapion, start: "11:15.33", end: "11:16.93", set_start: 24.0385, last: 0.4307, x: 0.035, y: 0.06} # 56_beat
+          # Grupo 15
+          - {path: *tapion, start: "11:17.02", end: "11:18.62", set_start: 24.4692, last: 1.5308, x: 0.965, y: 0.06} # 57_beat
+          - {path: *tapion, start: "11:18.71", end: "11:20.31", set_start: 24.8999, last: 1.1001, x: 0.035, y: 0.94} # 58_beat
+          - {path: *tapion, start: "11:20.40", end: "11:22.00", set_start: 25.3306, last: 0.6694, x: 0.035, y: 0.06} # 59_beat
+          - {path: *tapion, start: "11:20.40", end: "11:22.00", set_start: 25.7613, last: 0.2387, x: 0.965, y: 0.94} # 60_beat
+
+  - name: Tapion problems
+    # Primer beat (offset manual): 0.19 s
+    # Referencias anteriores:
+    # Marcas manuales: 0.49 y 0.93 s | intervalo 0.44 s | 4 golpes: 1.76 s
+    # Marcas manuales: 0.13 y 0.60 s | inicio 0.13 s | intervalo 0.47 s | 4 golpes: 1.88 s
+    # Pulso estimado por graves: 0.4292 s/golpe (~139.8 BPM) | 4 golpes: 1.717 s
+    audio: {path: *music, start: "01:06", end: "01:34"}
+    clips:
+      - name: Recuerdos
+        type: beat
+        background:
+          type: visualizer
+          style: particles
+          path: *music
+          start: "01:06"
+          end: "01:34"
+        scale: 0.52
+        presentation: rain
+        duration: 1.7168
+        playback: fit
+        # Inicio 0.190 s | intervalo 0.4292 s
+        clips:
+          # Grupo 1
+          - {path: *tapion, start: "11:36.00", end: "11:38.00", set_start: 0.1900, last: 1.7168, x: 0.035, y: 0.06} # 01_beat
+          - {path: *tapion, start: "11:39.60", end: "11:41.60", set_start: 0.6192, last: 1.2876, x: 0.965, y: 0.94} # 02_beat
+          - {path: *tapion, start: "11:43.21", end: "11:45.21", set_start: 1.0484, last: 0.8584, x: 0.965, y: 0.06} # 03_beat
+          - {path: *tapion, start: "11:43.21", end: "11:45.21", set_start: 1.4776, last: 0.4292, x: 0.035, y: 0.94} # 04_beat
+          # Grupo 2
+          - {path: *tapion, start: "11:46.81", end: "11:48.81", set_start: 1.9068, last: 1.7168, x: 0.965, y: 0.94} # 05_beat
+          - {path: *tapion, start: "11:50.42", end: "11:52.42", set_start: 2.3360, last: 1.2876, x: 0.965, y: 0.06} # 06_beat
+          - {path: *tapion, start: "11:54.02", end: "11:56.02", set_start: 2.7652, last: 0.8584, x: 0.035, y: 0.94} # 07_beat
+          - {path: *tapion, start: "11:54.02", end: "11:56.02", set_start: 3.1944, last: 0.4292, x: 0.035, y: 0.06} # 08_beat
+          # Grupo 3
+          - {path: *tapion, start: "11:57.63", end: "11:59.63", set_start: 3.6236, last: 1.7168, x: 0.965, y: 0.06} # 09_beat
+          - {path: *tapion, start: "12:01.23", end: "12:03.23", set_start: 4.0528, last: 1.2876, x: 0.035, y: 0.94} # 10_beat
+          - {path: *tapion, start: "12:04.83", end: "12:06.83", set_start: 4.4820, last: 0.8584, x: 0.035, y: 0.06} # 11_beat
+          - {path: *tapion, start: "12:04.83", end: "12:06.83", set_start: 4.9112, last: 0.4292, x: 0.965, y: 0.94} # 12_beat
+          # Grupo 4
+          - {path: *tapion, start: "12:08.44", end: "12:10.44", set_start: 5.3404, last: 1.7168, x: 0.035, y: 0.94} # 13_beat
+          - {path: *tapion, start: "12:12.04", end: "12:14.04", set_start: 5.7696, last: 1.2876, x: 0.035, y: 0.06} # 14_beat
+          - {path: *tapion, start: "12:15.65", end: "12:17.65", set_start: 6.1988, last: 0.8584, x: 0.965, y: 0.94} # 15_beat
+          - {path: *tapion, start: "12:15.65", end: "12:17.65", set_start: 6.6280, last: 0.4292, x: 0.965, y: 0.06} # 16_beat
+          # Grupo 5
+          - {path: *tapion, start: "12:19.25", end: "12:21.25", set_start: 7.0572, last: 1.7168, x: 0.035, y: 0.06} # 17_beat
+          - {path: *tapion, start: "12:22.85", end: "12:24.85", set_start: 7.4864, last: 1.2876, x: 0.965, y: 0.94} # 18_beat
+          - {path: *tapion, start: "12:26.46", end: "12:28.46", set_start: 7.9156, last: 0.8584, x: 0.965, y: 0.06} # 19_beat
+          - {path: *tapion, start: "12:26.46", end: "12:28.46", set_start: 8.3448, last: 0.4292, x: 0.035, y: 0.94} # 20_beat
+          # Grupo 6
+          - {path: *tapion, start: "12:30.06", end: "12:32.06", set_start: 8.7740, last: 1.7168, x: 0.965, y: 0.94} # 21_beat
+          - {path: *tapion, start: "12:33.67", end: "12:35.67", set_start: 9.2032, last: 1.2876, x: 0.965, y: 0.06} # 22_beat
+          - {path: *tapion, start: "12:37.27", end: "12:39.27", set_start: 9.6324, last: 0.8584, x: 0.035, y: 0.94} # 23_beat
+          - {path: *tapion, start: "12:37.27", end: "12:39.27", set_start: 10.0616, last: 0.4292, x: 0.035, y: 0.06} # 24_beat
+          # Grupo 7
+          - {path: *tapion, start: "12:40.88", end: "12:42.88", set_start: 10.4908, last: 1.7168, x: 0.965, y: 0.06} # 25_beat
+          - {path: *tapion, start: "12:44.48", end: "12:46.48", set_start: 10.9200, last: 1.2876, x: 0.035, y: 0.94} # 26_beat
+          - {path: *tapion, start: "12:48.08", end: "12:50.08", set_start: 11.3492, last: 0.8584, x: 0.035, y: 0.06} # 27_beat
+          - {path: *tapion, start: "12:48.08", end: "12:50.08", set_start: 11.7784, last: 0.4292, x: 0.965, y: 0.94} # 28_beat
+          # Grupo 8
+          - {path: *tapion, start: "12:51.69", end: "12:53.69", set_start: 12.2076, last: 1.7168, x: 0.035, y: 0.94} # 29_beat
+          - {path: *tapion, start: "12:55.29", end: "12:57.29", set_start: 12.6368, last: 1.2876, x: 0.035, y: 0.06} # 30_beat
+          - {path: *tapion, start: "12:58.90", end: "13:00.90", set_start: 13.0660, last: 0.8584, x: 0.965, y: 0.94} # 31_beat
+          - {path: *tapion, start: "12:58.90", end: "13:00.90", set_start: 13.4952, last: 0.4292, x: 0.965, y: 0.06} # 32_beat
+          # Grupo 9
+          - {path: *tapion, start: "13:02.50", end: "13:04.50", set_start: 13.9244, last: 1.7168, x: 0.035, y: 0.06} # 33_beat
+          - {path: *tapion, start: "13:06.10", end: "13:08.10", set_start: 14.3536, last: 1.2876, x: 0.965, y: 0.94} # 34_beat
+          - {path: *tapion, start: "13:09.71", end: "13:11.71", set_start: 14.7828, last: 0.8584, x: 0.965, y: 0.06} # 35_beat
+          - {path: *tapion, start: "13:09.71", end: "13:11.71", set_start: 15.2120, last: 0.4292, x: 0.035, y: 0.94} # 36_beat
+          # Grupo 10
+          - {path: *tapion, start: "13:13.31", end: "13:15.31", set_start: 15.6412, last: 1.7168, x: 0.965, y: 0.94} # 37_beat
+          - {path: *tapion, start: "13:16.92", end: "13:18.92", set_start: 16.0704, last: 1.2876, x: 0.965, y: 0.06} # 38_beat
+          - {path: *tapion, start: "13:20.52", end: "13:22.52", set_start: 16.4996, last: 0.8584, x: 0.035, y: 0.94} # 39_beat
+          - {path: *tapion, start: "13:20.52", end: "13:22.52", set_start: 16.9288, last: 0.4292, x: 0.035, y: 0.06} # 40_beat
+          # Grupo 11
+          - {path: *tapion, start: "13:24.13", end: "13:26.13", set_start: 17.3580, last: 1.7168, x: 0.965, y: 0.06} # 41_beat
+          - {path: *tapion, start: "13:27.73", end: "13:29.73", set_start: 17.7872, last: 1.2876, x: 0.035, y: 0.94} # 42_beat
+          - {path: *tapion, start: "13:31.33", end: "13:33.33", set_start: 18.2164, last: 0.8584, x: 0.035, y: 0.06} # 43_beat
+          - {path: *tapion, start: "13:31.33", end: "13:33.33", set_start: 18.6456, last: 0.4292, x: 0.965, y: 0.94} # 44_beat
+          # Grupo 12
+          - {path: *tapion, start: "13:34.94", end: "13:36.94", set_start: 19.0748, last: 1.7168, x: 0.035, y: 0.94} # 45_beat
+          - {path: *tapion, start: "13:38.54", end: "13:40.54", set_start: 19.5040, last: 1.2876, x: 0.035, y: 0.06} # 46_beat
+          - {path: *tapion, start: "13:42.15", end: "13:44.15", set_start: 19.9332, last: 0.8584, x: 0.965, y: 0.94} # 47_beat
+          - {path: *tapion, start: "13:42.15", end: "13:44.15", set_start: 20.3624, last: 0.4292, x: 0.965, y: 0.06} # 48_beat
+          # Grupo 13
+          - {path: *tapion, start: "13:45.75", end: "13:47.75", set_start: 20.7916, last: 1.7168, x: 0.035, y: 0.06} # 49_beat
+          - {path: *tapion, start: "13:49.35", end: "13:51.35", set_start: 21.2208, last: 1.2876, x: 0.965, y: 0.94} # 50_beat
+          - {path: *tapion, start: "13:52.96", end: "13:54.96", set_start: 21.6500, last: 0.8584, x: 0.965, y: 0.06} # 51_beat
+          - {path: *tapion, start: "13:52.96", end: "13:54.96", set_start: 22.0792, last: 0.4292, x: 0.035, y: 0.94} # 52_beat
+          # Grupo 14
+          - {path: *tapion, start: "13:56.56", end: "13:58.56", set_start: 22.5084, last: 1.7168, x: 0.965, y: 0.94} # 53_beat
+          - {path: *tapion, start: "14:00.17", end: "14:02.17", set_start: 22.9376, last: 1.2876, x: 0.965, y: 0.06} # 54_beat
+          - {path: *tapion, start: "14:03.77", end: "14:05.77", set_start: 23.3668, last: 0.8584, x: 0.035, y: 0.94} # 55_beat
+          - {path: *tapion, start: "14:03.77", end: "14:05.77", set_start: 23.7960, last: 0.4292, x: 0.035, y: 0.06} # 56_beat
+          # Grupo 15
+          - {path: *tapion, start: "14:07.38", end: "14:09.38", set_start: 24.2252, last: 1.7168, x: 0.965, y: 0.06} # 57_beat
+          - {path: *tapion, start: "14:10.98", end: "14:12.98", set_start: 24.6544, last: 1.2876, x: 0.035, y: 0.94} # 58_beat
+          - {path: *tapion, start: "14:14.58", end: "14:16.58", set_start: 25.0836, last: 0.8584, x: 0.035, y: 0.06} # 59_beat
+          - {path: *tapion, start: "14:14.58", end: "14:16.58", set_start: 25.5128, last: 0.4292, x: 0.965, y: 0.94} # 60_beat
+          # Grupo 16
+          - {path: *tapion, start: "14:18.19", end: "14:20.19", set_start: 25.9420, last: 1.7168, x: 0.035, y: 0.94} # 61_beat
+          - {path: *tapion, start: "14:21.79", end: "14:23.79", set_start: 26.3712, last: 1.2876, x: 0.035, y: 0.06} # 62_beat
+          - {path: *tapion, start: "14:25.40", end: "14:27.40", set_start: 26.8004, last: 0.8584, x: 0.965, y: 0.94} # 63_beat
+          - {path: *tapion, start: "14:25.40", end: "14:27.40", set_start: 27.2296, last: 0.4292, x: 0.965, y: 0.06} # 64_beat
+          # Grupo 17
+          - {path: *tapion, start: "14:29.00", end: "14:31.00", set_start: 27.6588, last: 0.3412, x: 0.035, y: 0.06} # 65_beat
+
+  - name: energy sphere
+    # Primer beat (offset manual): 0.10 s
+    # Pulso estimado por graves: 0.4249 s/golpe (~141.2 BPM) | 4 golpes: 1.700 s | tramo corto, orientativo
+    audio: {path: *music, start: "01:34", end: "01:36"}
+    clips:
+      - name: Recuerdos
+        type: beat
+        background:
+          type: visualizer
+          style: energy_sphere
+          path: *music
+          start: "01:34"
+          end: "01:36"
+        scale: 0.48
+        presentation: explosion
+        duration: 1.6996
+        playback: fit
+        # Inicio 0.100 s | intervalo 0.4249 s
+        clips:
+          # Grupo 1
+          - {path: *tapion, start: "14:40.00", end: "14:42.00", set_start: 0.1000, last: 1.6996, x: 0.035, y: 0.06} # 01_beat
+          - {path: *tapion, start: "15:58.33", end: "16:00.33", set_start: 0.5249, last: 1.2747, x: 0.965, y: 0.94} # 02_beat
+          - {path: *tapion, start: "17:16.67", end: "17:18.67", set_start: 0.9498, last: 0.8498, x: 0.965, y: 0.06} # 03_beat
+          - {path: *tapion, start: "17:16.67", end: "17:18.67", set_start: 1.3747, last: 0.4249, x: 0.035, y: 0.94} # 04_beat
+          # Grupo 2
+          - {path: *tapion, start: "18:35.00", end: "18:37.00", set_start: 1.7996, last: 0.2004, x: 0.965, y: 0.94} # 05_beat
+
+  - name: tunnel
+    # Primer beat (offset manual): 0.23 s
+    # Pulso estimado por graves: 0.4274 s/golpe (~140.4 BPM) | 4 golpes: 1.709 s
+    audio: {path: *music, start: "01:36", end: "01:57"}
+    clips:
+      - name: Recuerdos
+        type: beat
+        background:
+          type: visualizer
+          style: tunnel
+          path: *music
+          start: "01:36"
+          end: "01:57"
+        scale: 0.52
+        presentation: tunnel
+        duration: 1.7096
+        playback: fit
+        # Inicio 0.230 s | intervalo 0.4274 s
+        clips:
+          # Grupo 1
+          - {path: *tapion, start: "18:53.00", end: "18:55.00", set_start: 0.2300, last: 1.7096, x: 0.035, y: 0.06} # 01_beat
+          - {path: *tapion, start: "19:01.53", end: "19:03.53", set_start: 0.6574, last: 1.2822, x: 0.965, y: 0.94} # 02_beat
+          - {path: *tapion, start: "19:10.06", end: "19:12.06", set_start: 1.0848, last: 0.8548, x: 0.965, y: 0.06} # 03_beat
+          - {path: *tapion, start: "19:10.06", end: "19:12.06", set_start: 1.5122, last: 0.4274, x: 0.035, y: 0.94} # 04_beat
+          # Grupo 2
+          - {path: *tapion, start: "19:18.58", end: "19:20.58", set_start: 1.9396, last: 1.7096, x: 0.965, y: 0.94} # 05_beat
+          - {path: *tapion, start: "19:27.11", end: "19:29.11", set_start: 2.3670, last: 1.2822, x: 0.965, y: 0.06} # 06_beat
+          - {path: *tapion, start: "19:35.64", end: "19:37.64", set_start: 2.7944, last: 0.8548, x: 0.035, y: 0.94} # 07_beat
+          - {path: *tapion, start: "19:35.64", end: "19:37.64", set_start: 3.2218, last: 0.4274, x: 0.035, y: 0.06} # 08_beat
+          # Grupo 3
+          - {path: *tapion, start: "19:44.17", end: "19:46.17", set_start: 3.6492, last: 1.7096, x: 0.965, y: 0.06} # 09_beat
+          - {path: *tapion, start: "19:52.69", end: "19:54.69", set_start: 4.0766, last: 1.2822, x: 0.035, y: 0.94} # 10_beat
+          - {path: *tapion, start: "20:01.22", end: "20:03.22", set_start: 4.5040, last: 0.8548, x: 0.035, y: 0.06} # 11_beat
+          - {path: *tapion, start: "20:01.22", end: "20:03.22", set_start: 4.9314, last: 0.4274, x: 0.965, y: 0.94} # 12_beat
+          # Grupo 4
+          - {path: *tapion, start: "20:09.75", end: "20:11.75", set_start: 5.3588, last: 1.7096, x: 0.035, y: 0.94} # 13_beat
+          - {path: *tapion, start: "20:18.28", end: "20:20.28", set_start: 5.7862, last: 1.2822, x: 0.035, y: 0.06} # 14_beat
+          - {path: *tapion, start: "20:26.81", end: "20:28.81", set_start: 6.2136, last: 0.8548, x: 0.965, y: 0.94} # 15_beat
+          - {path: *tapion, start: "20:26.81", end: "20:28.81", set_start: 6.6410, last: 0.4274, x: 0.965, y: 0.06} # 16_beat
+          # Grupo 5
+          - {path: *tapion, start: "20:35.33", end: "20:37.33", set_start: 7.0684, last: 1.7096, x: 0.035, y: 0.06} # 17_beat
+          - {path: *tapion, start: "20:43.86", end: "20:45.86", set_start: 7.4958, last: 1.2822, x: 0.965, y: 0.94} # 18_beat
+          - {path: *tapion, start: "20:52.39", end: "20:54.39", set_start: 7.9232, last: 0.8548, x: 0.965, y: 0.06} # 19_beat
+          - {path: *tapion, start: "20:52.39", end: "20:54.39", set_start: 8.3506, last: 0.4274, x: 0.035, y: 0.94} # 20_beat
+          # Grupo 6
+          - {path: *tapion, start: "21:00.92", end: "21:02.92", set_start: 8.7780, last: 1.7096, x: 0.965, y: 0.94} # 21_beat
+          - {path: *tapion, start: "21:09.44", end: "21:11.44", set_start: 9.2054, last: 1.2822, x: 0.965, y: 0.06} # 22_beat
+          - {path: *tapion, start: "21:17.97", end: "21:19.97", set_start: 9.6328, last: 0.8548, x: 0.035, y: 0.94} # 23_beat
+          - {path: *tapion, start: "21:17.97", end: "21:19.97", set_start: 10.0602, last: 0.4274, x: 0.035, y: 0.06} # 24_beat
+          # Grupo 7
+          - {path: *tapion, start: "21:26.50", end: "21:28.50", set_start: 10.4876, last: 1.7096, x: 0.965, y: 0.06} # 25_beat
+          - {path: *tapion, start: "21:35.03", end: "21:37.03", set_start: 10.9150, last: 1.2822, x: 0.035, y: 0.94} # 26_beat
+          - {path: *tapion, start: "21:43.56", end: "21:45.56", set_start: 11.3424, last: 0.8548, x: 0.035, y: 0.06} # 27_beat
+          - {path: *tapion, start: "21:43.56", end: "21:45.56", set_start: 11.7698, last: 0.4274, x: 0.965, y: 0.94} # 28_beat
+          # Grupo 8
+          - {path: *tapion, start: "21:52.08", end: "21:54.08", set_start: 12.1972, last: 1.7096, x: 0.035, y: 0.94} # 29_beat
+          - {path: *tapion, start: "22:00.61", end: "22:02.61", set_start: 12.6246, last: 1.2822, x: 0.035, y: 0.06} # 30_beat
+          - {path: *tapion, start: "22:09.14", end: "22:11.14", set_start: 13.0520, last: 0.8548, x: 0.965, y: 0.94} # 31_beat
+          - {path: *tapion, start: "22:09.14", end: "22:11.14", set_start: 13.4794, last: 0.4274, x: 0.965, y: 0.06} # 32_beat
+          # Grupo 9
+          - {path: *tapion, start: "22:17.67", end: "22:19.67", set_start: 13.9068, last: 1.7096, x: 0.035, y: 0.06} # 33_beat
+          - {path: *tapion, start: "22:26.19", end: "22:28.19", set_start: 14.3342, last: 1.2822, x: 0.965, y: 0.94} # 34_beat
+          - {path: *tapion, start: "22:34.72", end: "22:36.72", set_start: 14.7616, last: 0.8548, x: 0.965, y: 0.06} # 35_beat
+          - {path: *tapion, start: "22:34.72", end: "22:36.72", set_start: 15.1890, last: 0.4274, x: 0.035, y: 0.94} # 36_beat
+          # Grupo 10
+          - {path: *tapion, start: "22:43.25", end: "22:45.25", set_start: 15.6164, last: 1.7096, x: 0.965, y: 0.94} # 37_beat
+          - {path: *tapion, start: "22:51.78", end: "22:53.78", set_start: 16.0438, last: 1.2822, x: 0.965, y: 0.06} # 38_beat
+          - {path: *tapion, start: "23:00.31", end: "23:02.31", set_start: 16.4712, last: 0.8548, x: 0.035, y: 0.94} # 39_beat
+          - {path: *tapion, start: "23:00.31", end: "23:02.31", set_start: 16.8986, last: 0.4274, x: 0.035, y: 0.06} # 40_beat
+          # Grupo 11
+          - {path: *tapion, start: "23:08.83", end: "23:10.83", set_start: 17.3260, last: 1.7096, x: 0.965, y: 0.06} # 41_beat
+          - {path: *tapion, start: "23:17.36", end: "23:19.36", set_start: 17.7534, last: 1.2822, x: 0.035, y: 0.94} # 42_beat
+          - {path: *tapion, start: "23:25.89", end: "23:27.89", set_start: 18.1808, last: 0.8548, x: 0.035, y: 0.06} # 43_beat
+          - {path: *tapion, start: "23:25.89", end: "23:27.89", set_start: 18.6082, last: 0.4274, x: 0.965, y: 0.94} # 44_beat
+          # Grupo 12
+          - {path: *tapion, start: "23:34.42", end: "23:36.42", set_start: 19.0356, last: 1.7096, x: 0.035, y: 0.94} # 45_beat
+          - {path: *tapion, start: "23:42.94", end: "23:44.94", set_start: 19.4630, last: 1.2822, x: 0.035, y: 0.06} # 46_beat
+          - {path: *tapion, start: "23:51.47", end: "23:53.47", set_start: 19.8904, last: 0.8548, x: 0.965, y: 0.94} # 47_beat
+          - {path: *tapion, start: "23:51.47", end: "23:53.47", set_start: 20.3178, last: 0.4274, x: 0.965, y: 0.06} # 48_beat
+          # Grupo 13
+          - {path: *tapion, start: "24:00.00", end: "24:02.00", set_start: 20.7452, last: 0.2548, x: 0.035, y: 0.06} # 49_beat
+
+  - name: oscilloscope
+    # Primer beat (offset manual): 0.06 s
+    # Pulso estimado por graves: 0.4082 s/golpe (~147 BPM) | 4 golpes: 1.633 s | tramo corto, orientativo
+    audio: {path: *music, start: "01:57", end: "02:04"}
+    clips:
+      - name: Recuerdos
+        type: beat
+        background:
+          type: visualizer
+          style: oscilloscope
+          path: *music
+          start: "01:57"
+          end: "02:04"
+        scale: 0.36
+        presentation: scattered_cards
+        playback: fit
+        # Inicio 0.060 s | intervalo 0.4082 s
+        clips:
+          # Grupo 1
+          - {path: *tapion, start: "24:45.00", end: "24:47.00", set_start: 0.0600, last: 1.6328, x: 0.035, y: 0.06} # 01_beat
+          - {path: *tapion, start: "24:52.83", end: "24:54.83", set_start: 0.4682, last: 1.2246, x: 0.965, y: 0.94} # 02_beat
+          - {path: *tapion, start: "25:00.67", end: "25:02.67", set_start: 0.8764, last: 0.8164, x: 0.965, y: 0.06} # 03_beat
+          - {path: *tapion, start: "25:00.67", end: "25:02.67", set_start: 1.2846, last: 0.4082, x: 0.035, y: 0.94} # 04_beat
+          # Grupo 2
+          - {path: *tapion, start: "25:08.50", end: "25:10.50", set_start: 1.6928, last: 1.6328, x: 0.965, y: 0.94} # 05_beat
+          - {path: *tapion, start: "25:16.33", end: "25:18.33", set_start: 2.1010, last: 1.2246, x: 0.965, y: 0.06} # 06_beat
+          - {path: *tapion, start: "25:24.17", end: "25:26.17", set_start: 2.5092, last: 0.8164, x: 0.035, y: 0.94} # 07_beat
+          - {path: *tapion, start: "25:24.17", end: "25:26.17", set_start: 2.9174, last: 0.4082, x: 0.035, y: 0.06} # 08_beat
+          # Grupo 3
+          - {path: *tapion, start: "25:32.00", end: "25:34.00", set_start: 3.3256, last: 1.6328, x: 0.965, y: 0.06} # 09_beat
+          - {path: *tapion, start: "25:39.83", end: "25:41.83", set_start: 3.7338, last: 1.2246, x: 0.035, y: 0.94} # 10_beat
+          - {path: *tapion, start: "25:47.67", end: "25:49.67", set_start: 4.1420, last: 0.8164, x: 0.035, y: 0.06} # 11_beat
+          - {path: *tapion, start: "25:47.67", end: "25:49.67", set_start: 4.5502, last: 0.4082, x: 0.965, y: 0.94} # 12_beat
+          # Grupo 4
+          - {path: *tapion, start: "25:55.50", end: "25:57.50", set_start: 4.9584, last: 1.6328, x: 0.035, y: 0.94} # 13_beat
+          - {path: *tapion, start: "26:03.33", end: "26:05.33", set_start: 5.3666, last: 1.2246, x: 0.035, y: 0.06} # 14_beat
+          - {path: *tapion, start: "26:11.17", end: "26:13.17", set_start: 5.7748, last: 0.8164, x: 0.965, y: 0.94} # 15_beat
+          - {path: *tapion, start: "26:11.17", end: "26:13.17", set_start: 6.1830, last: 0.4082, x: 0.965, y: 0.06} # 16_beat
+          # Grupo 5
+          - {path: *tapion, start: "26:19.00", end: "26:21.00", set_start: 6.5912, last: 0.4088, x: 0.035, y: 0.06} # 17_beat
+
+  - name: milkdrop
+    # Primer beat (offset manual): 0.06 s
+    # Pulso estimado por graves: 0.4249 s/golpe (~141.2 BPM) | 4 golpes: 1.700 s
+    audio: {path: *music, start: "02:04", end: "02:30"}
+    clips:
+      - name: Recuerdos
+        type: beat
+        background:
+          type: visualizer
+          style: milkdrop
+          path: *music
+          start: "02:04"
+          end: "02:30"
+        scale: 0.52
+        presentation: spiral
+        duration: 1.6996
+        playback: fit
+        # Inicio 0.060 s | intervalo 0.4249 s
+        clips:
+          # Grupo 1
+          - {path: *tapion, start: "26:33.00", end: "26:35.00", set_start: 0.0600, last: 1.6996, x: 0.035, y: 0.06} # 01_beat
+          - {path: *tapion, start: "26:38.73", end: "26:40.73", set_start: 0.4849, last: 1.2747, x: 0.965, y: 0.94} # 02_beat
+          - {path: *tapion, start: "26:44.47", end: "26:46.47", set_start: 0.9098, last: 0.8498, x: 0.965, y: 0.06} # 03_beat
+          - {path: *tapion, start: "26:44.47", end: "26:46.47", set_start: 1.3347, last: 0.4249, x: 0.035, y: 0.94} # 04_beat
+          # Grupo 2
+          - {path: *tapion, start: "26:50.20", end: "26:52.20", set_start: 1.7596, last: 1.6996, x: 0.965, y: 0.94} # 05_beat
+          - {path: *tapion, start: "26:55.93", end: "26:57.93", set_start: 2.1845, last: 1.2747, x: 0.965, y: 0.06} # 06_beat
+          - {path: *tapion, start: "27:01.67", end: "27:03.67", set_start: 2.6094, last: 0.8498, x: 0.035, y: 0.94} # 07_beat
+          - {path: *tapion, start: "27:01.67", end: "27:03.67", set_start: 3.0343, last: 0.4249, x: 0.035, y: 0.06} # 08_beat
+          # Grupo 3
+          - {path: *tapion, start: "27:07.40", end: "27:09.40", set_start: 3.4592, last: 1.6996, x: 0.965, y: 0.06} # 09_beat
+          - {path: *tapion, start: "27:13.13", end: "27:15.13", set_start: 3.8841, last: 1.2747, x: 0.035, y: 0.94} # 10_beat
+          - {path: *tapion, start: "27:18.87", end: "27:20.87", set_start: 4.3090, last: 0.8498, x: 0.035, y: 0.06} # 11_beat
+          - {path: *tapion, start: "27:18.87", end: "27:20.87", set_start: 4.7339, last: 0.4249, x: 0.965, y: 0.94} # 12_beat
+          # Grupo 4
+          - {path: *tapion, start: "27:24.60", end: "27:26.60", set_start: 5.1588, last: 1.6996, x: 0.035, y: 0.94} # 13_beat
+          - {path: *tapion, start: "27:30.33", end: "27:32.33", set_start: 5.5837, last: 1.2747, x: 0.035, y: 0.06} # 14_beat
+          - {path: *tapion, start: "27:36.07", end: "27:38.07", set_start: 6.0086, last: 0.8498, x: 0.965, y: 0.94} # 15_beat
+          - {path: *tapion, start: "27:36.07", end: "27:38.07", set_start: 6.4335, last: 0.4249, x: 0.965, y: 0.06} # 16_beat
+          # Grupo 5
+          - {path: *tapion, start: "27:41.80", end: "27:43.80", set_start: 6.8584, last: 1.6996, x: 0.035, y: 0.06} # 17_beat
+          - {path: *tapion, start: "27:47.53", end: "27:49.53", set_start: 7.2833, last: 1.2747, x: 0.965, y: 0.94} # 18_beat
+          - {path: *tapion, start: "27:53.27", end: "27:55.27", set_start: 7.7082, last: 0.8498, x: 0.965, y: 0.06} # 19_beat
+          - {path: *tapion, start: "27:53.27", end: "27:55.27", set_start: 8.1331, last: 0.4249, x: 0.035, y: 0.94} # 20_beat
+          # Grupo 6
+          - {path: *tapion, start: "27:59.00", end: "28:01.00", set_start: 8.5580, last: 1.6996, x: 0.965, y: 0.94} # 21_beat
+          - {path: *tapion, start: "28:04.73", end: "28:06.73", set_start: 8.9829, last: 1.2747, x: 0.965, y: 0.06} # 22_beat
+          - {path: *tapion, start: "28:10.47", end: "28:12.47", set_start: 9.4078, last: 0.8498, x: 0.035, y: 0.94} # 23_beat
+          - {path: *tapion, start: "28:10.47", end: "28:12.47", set_start: 9.8327, last: 0.4249, x: 0.035, y: 0.06} # 24_beat
+          # Grupo 7
+          - {path: *tapion, start: "28:16.20", end: "28:18.20", set_start: 10.2576, last: 1.6996, x: 0.965, y: 0.06} # 25_beat
+          - {path: *tapion, start: "28:21.93", end: "28:23.93", set_start: 10.6825, last: 1.2747, x: 0.035, y: 0.94} # 26_beat
+          - {path: *tapion, start: "28:27.67", end: "28:29.67", set_start: 11.1074, last: 0.8498, x: 0.035, y: 0.06} # 27_beat
+          - {path: *tapion, start: "28:27.67", end: "28:29.67", set_start: 11.5323, last: 0.4249, x: 0.965, y: 0.94} # 28_beat
+          # Grupo 8
+          - {path: *tapion, start: "28:33.40", end: "28:35.40", set_start: 11.9572, last: 1.6996, x: 0.035, y: 0.94} # 29_beat
+          - {path: *tapion, start: "28:39.13", end: "28:41.13", set_start: 12.3821, last: 1.2747, x: 0.035, y: 0.06} # 30_beat
+          - {path: *tapion, start: "28:44.87", end: "28:46.87", set_start: 12.8070, last: 0.8498, x: 0.965, y: 0.94} # 31_beat
+          - {path: *tapion, start: "28:44.87", end: "28:46.87", set_start: 13.2319, last: 0.4249, x: 0.965, y: 0.06} # 32_beat
+          # Grupo 9
+          - {path: *tapion, start: "28:50.60", end: "28:52.60", set_start: 13.6568, last: 1.6996, x: 0.035, y: 0.06} # 33_beat
+          - {path: *tapion, start: "28:56.33", end: "28:58.33", set_start: 14.0817, last: 1.2747, x: 0.965, y: 0.94} # 34_beat
+          - {path: *tapion, start: "29:02.07", end: "29:04.07", set_start: 14.5066, last: 0.8498, x: 0.965, y: 0.06} # 35_beat
+          - {path: *tapion, start: "29:02.07", end: "29:04.07", set_start: 14.9315, last: 0.4249, x: 0.035, y: 0.94} # 36_beat
+          # Grupo 10
+          - {path: *tapion, start: "29:07.80", end: "29:09.80", set_start: 15.3564, last: 1.6996, x: 0.965, y: 0.94} # 37_beat
+          - {path: *tapion, start: "29:13.53", end: "29:15.53", set_start: 15.7813, last: 1.2747, x: 0.965, y: 0.06} # 38_beat
+          - {path: *tapion, start: "29:19.27", end: "29:21.27", set_start: 16.2062, last: 0.8498, x: 0.035, y: 0.94} # 39_beat
+          - {path: *tapion, start: "29:19.27", end: "29:21.27", set_start: 16.6311, last: 0.4249, x: 0.035, y: 0.06} # 40_beat
+          # Grupo 11
+          - {path: *tapion, start: "29:25.00", end: "29:27.00", set_start: 17.0560, last: 1.6996, x: 0.965, y: 0.06} # 41_beat
+          - {path: *tapion, start: "29:30.73", end: "29:32.73", set_start: 17.4809, last: 1.2747, x: 0.035, y: 0.94} # 42_beat
+          - {path: *tapion, start: "29:36.47", end: "29:38.47", set_start: 17.9058, last: 0.8498, x: 0.035, y: 0.06} # 43_beat
+          - {path: *tapion, start: "29:36.47", end: "29:38.47", set_start: 18.3307, last: 0.4249, x: 0.965, y: 0.94} # 44_beat
+          # Grupo 12
+          - {path: *tapion, start: "29:42.20", end: "29:44.20", set_start: 18.7556, last: 1.6996, x: 0.035, y: 0.94} # 45_beat
+          - {path: *tapion, start: "29:47.93", end: "29:49.93", set_start: 19.1805, last: 1.2747, x: 0.035, y: 0.06} # 46_beat
+          - {path: *tapion, start: "29:53.67", end: "29:55.67", set_start: 19.6054, last: 0.8498, x: 0.965, y: 0.94} # 47_beat
+          - {path: *tapion, start: "29:53.67", end: "29:55.67", set_start: 20.0303, last: 0.4249, x: 0.965, y: 0.06} # 48_beat
+          # Grupo 13
+          - {path: *tapion, start: "29:59.40", end: "30:01.40", set_start: 20.4552, last: 1.6996, x: 0.035, y: 0.06} # 49_beat
+          - {path: *tapion, start: "30:05.13", end: "30:07.13", set_start: 20.8801, last: 1.2747, x: 0.965, y: 0.94} # 50_beat
+          - {path: *tapion, start: "30:10.87", end: "30:12.87", set_start: 21.3050, last: 0.8498, x: 0.965, y: 0.06} # 51_beat
+          - {path: *tapion, start: "30:10.87", end: "30:12.87", set_start: 21.7299, last: 0.4249, x: 0.035, y: 0.94} # 52_beat
+          # Grupo 14
+          - {path: *tapion, start: "30:16.60", end: "30:18.60", set_start: 22.1548, last: 1.6996, x: 0.965, y: 0.94} # 53_beat
+          - {path: *tapion, start: "30:22.33", end: "30:24.33", set_start: 22.5797, last: 1.2747, x: 0.965, y: 0.06} # 54_beat
+          - {path: *tapion, start: "30:28.07", end: "30:30.07", set_start: 23.0046, last: 0.8498, x: 0.035, y: 0.94} # 55_beat
+          - {path: *tapion, start: "30:28.07", end: "30:30.07", set_start: 23.4295, last: 0.4249, x: 0.035, y: 0.06} # 56_beat
+          # Grupo 15
+          - {path: *tapion, start: "30:33.80", end: "30:35.80", set_start: 23.8544, last: 1.6996, x: 0.965, y: 0.06} # 57_beat
+          - {path: *tapion, start: "30:39.53", end: "30:41.53", set_start: 24.2793, last: 1.2747, x: 0.035, y: 0.94} # 58_beat
+          - {path: *tapion, start: "30:45.27", end: "30:47.27", set_start: 24.7042, last: 0.8498, x: 0.035, y: 0.06} # 59_beat
+          - {path: *tapion, start: "30:45.27", end: "30:47.27", set_start: 25.1291, last: 0.4249, x: 0.965, y: 0.94} # 60_beat
+          # Grupo 16
+          - {path: *tapion, start: "30:51.00", end: "30:53.00", set_start: 25.5540, last: 0.4460, x: 0.035, y: 0.94} # 61_beat
+
+  - name: Break
+    # Primer beat (offset manual): 0.12 s
+    # Pulso estimado por tramo: 0.4237 s/golpe (~141.6 BPM)
+    audio: {path: *music, start: "02:30", end: "02:51"}
+    clips:
+      - name: Recuerdos
+        type: beat
+        background:
+          type: visualizer
+          style: waveform
+          path: *music
+          start: "02:30"
+          end: "02:51"
+        scale: 0.36
+        presentation: constellation
+        playback: fit
+        # Inicio 0.120 s | intervalo 0.4237 s
+        clips:
+          # Grupo 1
+          - {path: *tapion, start: "31:00.00", end: "31:02.00", set_start: 0.1200, last: 1.6948, x: 0.035, y: 0.06} # 01_beat
+          - {path: *tapion, start: "31:04.57", end: "31:06.57", set_start: 0.5437, last: 1.2711, x: 0.965, y: 0.94} # 02_beat
+          - {path: *tapion, start: "31:09.14", end: "31:11.14", set_start: 0.9674, last: 0.8474, x: 0.965, y: 0.06} # 03_beat
+          - {path: *tapion, start: "31:09.14", end: "31:11.14", set_start: 1.3911, last: 0.4237, x: 0.035, y: 0.94} # 04_beat
+          # Grupo 2
+          - {path: *tapion, start: "31:13.70", end: "31:15.70", set_start: 1.8148, last: 1.6948, x: 0.965, y: 0.94} # 05_beat
+          - {path: *tapion, start: "31:18.27", end: "31:20.27", set_start: 2.2385, last: 1.2711, x: 0.965, y: 0.06} # 06_beat
+          - {path: *tapion, start: "31:22.84", end: "31:24.84", set_start: 2.6622, last: 0.8474, x: 0.035, y: 0.94} # 07_beat
+          - {path: *tapion, start: "31:22.84", end: "31:24.84", set_start: 3.0859, last: 0.4237, x: 0.035, y: 0.06} # 08_beat
+          # Grupo 3
+          - {path: *tapion, start: "31:27.41", end: "31:29.41", set_start: 3.5096, last: 1.6948, x: 0.965, y: 0.06} # 09_beat
+          - {path: *tapion, start: "31:31.97", end: "31:33.97", set_start: 3.9333, last: 1.2711, x: 0.035, y: 0.94} # 10_beat
+          - {path: *tapion, start: "31:36.54", end: "31:38.54", set_start: 4.3570, last: 0.8474, x: 0.035, y: 0.06} # 11_beat
+          - {path: *tapion, start: "31:36.54", end: "31:38.54", set_start: 4.7807, last: 0.4237, x: 0.965, y: 0.94} # 12_beat
+          # Grupo 4
+          - {path: *tapion, start: "31:41.11", end: "31:43.11", set_start: 5.2044, last: 1.6948, x: 0.035, y: 0.94} # 13_beat
+          - {path: *tapion, start: "31:45.68", end: "31:47.68", set_start: 5.6281, last: 1.2711, x: 0.035, y: 0.06} # 14_beat
+          - {path: *tapion, start: "31:50.24", end: "31:52.24", set_start: 6.0518, last: 0.8474, x: 0.965, y: 0.94} # 15_beat
+          - {path: *tapion, start: "31:50.24", end: "31:52.24", set_start: 6.4755, last: 0.4237, x: 0.965, y: 0.06} # 16_beat
+          # Grupo 5
+          - {path: *tapion, start: "31:54.81", end: "31:56.81", set_start: 6.8992, last: 1.6948, x: 0.035, y: 0.06} # 17_beat
+          - {path: *tapion, start: "31:59.38", end: "32:01.38", set_start: 7.3229, last: 1.2711, x: 0.965, y: 0.94} # 18_beat
+          - {path: *tapion, start: "32:03.95", end: "32:05.95", set_start: 7.7466, last: 0.8474, x: 0.965, y: 0.06} # 19_beat
+          - {path: *tapion, start: "32:03.95", end: "32:05.95", set_start: 8.1703, last: 0.4237, x: 0.035, y: 0.94} # 20_beat
+          # Grupo 6
+          - {path: *tapion, start: "32:08.51", end: "32:10.51", set_start: 8.5940, last: 1.6948, x: 0.965, y: 0.94} # 21_beat
+          - {path: *tapion, start: "32:13.08", end: "32:15.08", set_start: 9.0177, last: 1.2711, x: 0.965, y: 0.06} # 22_beat
+          - {path: *tapion, start: "32:17.65", end: "32:19.65", set_start: 9.4414, last: 0.8474, x: 0.035, y: 0.94} # 23_beat
+          - {path: *tapion, start: "32:17.65", end: "32:19.65", set_start: 9.8651, last: 0.4237, x: 0.035, y: 0.06} # 24_beat
+          # Grupo 7
+          - {path: *tapion, start: "32:22.22", end: "32:24.22", set_start: 10.2888, last: 1.6948, x: 0.965, y: 0.06} # 25_beat
+          - {path: *tapion, start: "32:26.78", end: "32:28.78", set_start: 10.7125, last: 1.2711, x: 0.035, y: 0.94} # 26_beat
+          - {path: *tapion, start: "32:31.35", end: "32:33.35", set_start: 11.1362, last: 0.8474, x: 0.035, y: 0.06} # 27_beat
+          - {path: *tapion, start: "32:31.35", end: "32:33.35", set_start: 11.5599, last: 0.4237, x: 0.965, y: 0.94} # 28_beat
+          # Grupo 8
+          - {path: *tapion, start: "32:35.92", end: "32:37.92", set_start: 11.9836, last: 1.6948, x: 0.035, y: 0.94} # 29_beat
+          - {path: *tapion, start: "32:40.49", end: "32:42.49", set_start: 12.4073, last: 1.2711, x: 0.035, y: 0.06} # 30_beat
+          - {path: *tapion, start: "32:45.05", end: "32:47.05", set_start: 12.8310, last: 0.8474, x: 0.965, y: 0.94} # 31_beat
+          - {path: *tapion, start: "32:45.05", end: "32:47.05", set_start: 13.2547, last: 0.4237, x: 0.965, y: 0.06} # 32_beat
+          # Grupo 9
+          - {path: *tapion, start: "32:49.62", end: "32:51.62", set_start: 13.6784, last: 1.6948, x: 0.035, y: 0.06} # 33_beat
+          - {path: *tapion, start: "32:54.19", end: "32:56.19", set_start: 14.1021, last: 1.2711, x: 0.965, y: 0.94} # 34_beat
+          - {path: *tapion, start: "32:58.76", end: "33:00.76", set_start: 14.5258, last: 0.8474, x: 0.965, y: 0.06} # 35_beat
+          - {path: *tapion, start: "32:58.76", end: "33:00.76", set_start: 14.9495, last: 0.4237, x: 0.035, y: 0.94} # 36_beat
+          # Grupo 10
+          - {path: *tapion, start: "33:03.32", end: "33:05.32", set_start: 15.3732, last: 1.6948, x: 0.965, y: 0.94} # 37_beat
+          - {path: *tapion, start: "33:07.89", end: "33:09.89", set_start: 15.7969, last: 1.2711, x: 0.965, y: 0.06} # 38_beat
+          - {path: *tapion, start: "33:12.46", end: "33:14.46", set_start: 16.2206, last: 0.8474, x: 0.035, y: 0.94} # 39_beat
+          - {path: *tapion, start: "33:12.46", end: "33:14.46", set_start: 16.6443, last: 0.4237, x: 0.035, y: 0.06} # 40_beat
+          # Grupo 11
+          - {path: *tapion, start: "33:17.03", end: "33:19.03", set_start: 17.0680, last: 1.6948, x: 0.965, y: 0.06} # 41_beat
+          - {path: *tapion, start: "33:21.59", end: "33:23.59", set_start: 17.4917, last: 1.2711, x: 0.035, y: 0.94} # 42_beat
+          - {path: *tapion, start: "33:26.16", end: "33:28.16", set_start: 17.9154, last: 0.8474, x: 0.035, y: 0.06} # 43_beat
+          - {path: *tapion, start: "33:26.16", end: "33:28.16", set_start: 18.3391, last: 0.4237, x: 0.965, y: 0.94} # 44_beat
+          # Grupo 12
+          - {path: *tapion, start: "33:30.73", end: "33:32.73", set_start: 18.7628, last: 1.6948, x: 0.035, y: 0.94} # 45_beat
+          - {path: *tapion, start: "33:35.30", end: "33:37.30", set_start: 19.1865, last: 1.2711, x: 0.035, y: 0.06} # 46_beat
+          - {path: *tapion, start: "33:39.86", end: "33:41.86", set_start: 19.6102, last: 0.8474, x: 0.965, y: 0.94} # 47_beat
+          - {path: *tapion, start: "33:39.86", end: "33:41.86", set_start: 20.0339, last: 0.4237, x: 0.965, y: 0.06} # 48_beat
+          # Grupo 13
+          - {path: *tapion, start: "33:44.43", end: "33:46.43", set_start: 20.4576, last: 0.5424, x: 0.035, y: 0.06} # 49_beat
+          - {path: *tapion, start: "33:49.00", end: "33:51.00", set_start: 20.8813, last: 0.1187, x: 0.965, y: 0.94} # 50_beat
+
+  - name: Lucha
+    # Primer beat (offset manual): 0.10 s
+    # Pulso estimado por tramo: 0.4225 s/golpe (~142 BPM)
+    audio: {path: *music, start: "02:51", end: "02:59"}
+    clips:
+      - name: Recuerdos
+        type: beat
+        background:
+          type: visualizer
+          style: tunnel
+          path: *music
+          start: "02:51"
+          end: "02:59"
+        scale: 0.48
+        presentation: carousel
+        duration: 1.69
+        playback: fit
+        # Inicio 0.100 s | intervalo 0.4225 s
+        clips:
+          # Grupo 1
+          - {path: *tapion, start: "34:40.00", end: "34:42.00", set_start: 0.1000, last: 1.6900, x: 0.035, y: 0.06} # 01_beat
+          - {path: *tapion, start: "35:15.86", end: "35:17.86", set_start: 0.5225, last: 1.2675, x: 0.965, y: 0.94} # 02_beat
+          - {path: *tapion, start: "35:51.71", end: "35:53.71", set_start: 0.9450, last: 0.8450, x: 0.965, y: 0.06} # 03_beat
+          - {path: *tapion, start: "35:51.71", end: "35:53.71", set_start: 1.3675, last: 0.4225, x: 0.035, y: 0.94} # 04_beat
+          # Grupo 2
+          - {path: *tapion, start: "36:27.57", end: "36:29.57", set_start: 1.7900, last: 1.6900, x: 0.965, y: 0.94} # 05_beat
+          - {path: *tapion, start: "37:03.43", end: "37:05.43", set_start: 2.2125, last: 1.2675, x: 0.965, y: 0.06} # 06_beat
+          - {path: *tapion, start: "37:39.29", end: "37:41.29", set_start: 2.6350, last: 0.8450, x: 0.035, y: 0.94} # 07_beat
+          - {path: *tapion, start: "37:39.29", end: "37:41.29", set_start: 3.0575, last: 0.4225, x: 0.035, y: 0.06} # 08_beat
+          # Grupo 3
+          - {path: *tapion, start: "38:15.14", end: "38:17.14", set_start: 3.4800, last: 1.6900, x: 0.965, y: 0.06} # 09_beat
+          - {path: *tapion, start: "38:51.00", end: "38:53.00", set_start: 3.9025, last: 1.2675, x: 0.035, y: 0.94} # 10_beat
+          - {path: *tapion, start: "39:26.86", end: "39:28.86", set_start: 4.3250, last: 0.8450, x: 0.035, y: 0.06} # 11_beat
+          - {path: *tapion, start: "39:26.86", end: "39:28.86", set_start: 4.7475, last: 0.4225, x: 0.965, y: 0.94} # 12_beat
+          # Grupo 4
+          - {path: *tapion, start: "40:02.71", end: "40:04.71", set_start: 5.1700, last: 1.6900, x: 0.035, y: 0.94} # 13_beat
+          - {path: *tapion, start: "40:38.57", end: "40:40.57", set_start: 5.5925, last: 1.2675, x: 0.035, y: 0.06} # 14_beat
+          - {path: *tapion, start: "41:14.43", end: "41:16.43", set_start: 6.0150, last: 0.8450, x: 0.965, y: 0.94} # 15_beat
+          - {path: *tapion, start: "41:14.43", end: "41:16.43", set_start: 6.4375, last: 0.4225, x: 0.965, y: 0.06} # 16_beat
+          # Grupo 5
+          - {path: *tapion, start: "41:50.29", end: "41:52.29", set_start: 6.8600, last: 1.1400, x: 0.035, y: 0.06} # 17_beat
+          - {path: *tapion, start: "42:26.14", end: "42:28.14", set_start: 7.2825, last: 0.7175, x: 0.965, y: 0.94} # 18_beat
+          - {path: *tapion, start: "43:02.00", end: "43:04.00", set_start: 7.7050, last: 0.2950, x: 0.965, y: 0.06} # 19_beat
+
+  - name: Ataque del dragon
+    # Primer beat (offset manual): 0.14 s
+    # Pulso estimado por tramo: 0.4225 s/golpe (~142 BPM)
+    audio: {path: *music, start: "02:59", end: "03:13"}
+    clips:
+      - name: Recuerdos
+        type: beat
+        background:
+          type: visualizer
+          style: energy_sphere
+          path: *music
+          start: "02:59"
+          end: "03:13"
+        scale: 0.50
+        presentation: gravity
+        duration: 1.69
+        playback: fit
+        # Inicio 0.140 s | intervalo 0.4225 s
+        clips:
+          # Grupo 1
+          - {path: *tapion, start: "45:00.00", end: "45:02.00", set_start: 0.1400, last: 1.6900, x: 0.035, y: 0.06} # 01_beat
+          - {path: *tapion, start: "45:05.08", end: "45:07.08", set_start: 0.5625, last: 1.2675, x: 0.965, y: 0.94} # 02_beat
+          - {path: *tapion, start: "45:10.17", end: "45:12.17", set_start: 0.9850, last: 0.8450, x: 0.965, y: 0.06} # 03_beat
+          - {path: *tapion, start: "45:10.17", end: "45:12.17", set_start: 1.4075, last: 0.4225, x: 0.035, y: 0.94} # 04_beat
+          # Grupo 2
+          - {path: *tapion, start: "45:15.25", end: "45:17.25", set_start: 1.8300, last: 1.6900, x: 0.965, y: 0.94} # 05_beat
+          - {path: *tapion, start: "45:20.33", end: "45:22.33", set_start: 2.2525, last: 1.2675, x: 0.965, y: 0.06} # 06_beat
+          - {path: *tapion, start: "45:25.42", end: "45:27.42", set_start: 2.6750, last: 0.8450, x: 0.035, y: 0.94} # 07_beat
+          - {path: *tapion, start: "45:25.42", end: "45:27.42", set_start: 3.0975, last: 0.4225, x: 0.035, y: 0.06} # 08_beat
+          # Grupo 3
+          - {path: *tapion, start: "45:30.50", end: "45:32.50", set_start: 3.5200, last: 1.6900, x: 0.965, y: 0.06} # 09_beat
+          - {path: *tapion, start: "45:35.58", end: "45:37.58", set_start: 3.9425, last: 1.2675, x: 0.035, y: 0.94} # 10_beat
+          - {path: *tapion, start: "45:40.67", end: "45:42.67", set_start: 4.3650, last: 0.8450, x: 0.035, y: 0.06} # 11_beat
+          - {path: *tapion, start: "45:40.67", end: "45:42.67", set_start: 4.7875, last: 0.4225, x: 0.965, y: 0.94} # 12_beat
+          # Grupo 4
+          - {path: *tapion, start: "45:45.75", end: "45:47.75", set_start: 5.2100, last: 1.6900, x: 0.035, y: 0.94} # 13_beat
+          - {path: *tapion, start: "45:50.83", end: "45:52.83", set_start: 5.6325, last: 1.2675, x: 0.035, y: 0.06} # 14_beat
+          - {path: *tapion, start: "45:55.92", end: "45:57.92", set_start: 6.0550, last: 0.8450, x: 0.965, y: 0.94} # 15_beat
+          - {path: *tapion, start: "45:55.92", end: "45:57.92", set_start: 6.4775, last: 0.4225, x: 0.965, y: 0.06} # 16_beat
+          # Grupo 5
+          - {path: *tapion, start: "46:01.00", end: "46:03.00", set_start: 6.9000, last: 1.6900, x: 0.035, y: 0.06} # 17_beat
+          - {path: *tapion, start: "46:06.08", end: "46:08.08", set_start: 7.3225, last: 1.2675, x: 0.965, y: 0.94} # 18_beat
+          - {path: *tapion, start: "46:11.17", end: "46:13.17", set_start: 7.7450, last: 0.8450, x: 0.965, y: 0.06} # 19_beat
+          - {path: *tapion, start: "46:11.17", end: "46:13.17", set_start: 8.1675, last: 0.4225, x: 0.035, y: 0.94} # 20_beat
+          # Grupo 6
+          - {path: *tapion, start: "46:16.25", end: "46:18.25", set_start: 8.5900, last: 1.6900, x: 0.965, y: 0.94} # 21_beat
+          - {path: *tapion, start: "46:21.33", end: "46:23.33", set_start: 9.0125, last: 1.2675, x: 0.965, y: 0.06} # 22_beat
+          - {path: *tapion, start: "46:26.42", end: "46:28.42", set_start: 9.4350, last: 0.8450, x: 0.035, y: 0.94} # 23_beat
+          - {path: *tapion, start: "46:26.42", end: "46:28.42", set_start: 9.8575, last: 0.4225, x: 0.035, y: 0.06} # 24_beat
+          # Grupo 7
+          - {path: *tapion, start: "46:31.50", end: "46:33.50", set_start: 10.2800, last: 1.6900, x: 0.965, y: 0.06} # 25_beat
+          - {path: *tapion, start: "46:36.58", end: "46:38.58", set_start: 10.7025, last: 1.2675, x: 0.035, y: 0.94} # 26_beat
+          - {path: *tapion, start: "46:41.67", end: "46:43.67", set_start: 11.1250, last: 0.8450, x: 0.035, y: 0.06} # 27_beat
+          - {path: *tapion, start: "46:41.67", end: "46:43.67", set_start: 11.5475, last: 0.4225, x: 0.965, y: 0.94} # 28_beat
+          # Grupo 8
+          - {path: *tapion, start: "46:46.75", end: "46:48.75", set_start: 11.9700, last: 1.6900, x: 0.035, y: 0.94} # 29_beat
+          - {path: *tapion, start: "46:51.83", end: "46:53.83", set_start: 12.3925, last: 1.2675, x: 0.035, y: 0.06} # 30_beat
+          - {path: *tapion, start: "46:56.92", end: "46:58.92", set_start: 12.8150, last: 0.8450, x: 0.965, y: 0.94} # 31_beat
+          - {path: *tapion, start: "46:56.92", end: "46:58.92", set_start: 13.2375, last: 0.4225, x: 0.965, y: 0.06} # 32_beat
+          # Grupo 9
+          - {path: *tapion, start: "47:02.00", end: "47:04.00", set_start: 13.6600, last: 0.3400, x: 0.035, y: 0.06} # 33_beat

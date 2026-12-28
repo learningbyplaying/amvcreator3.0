@@ -12,6 +12,8 @@ from .ffmpeg import AUDIO_CODEC, VIDEO, CONCAT, playlist, tempo
 from .signature import collection_key, media_key, signature
 from .stats import describe, section_stats
 from .transitions import compose
+from domain.visualizer import VisualizerClip
+from .visualizer import render_visualizer
 
 
 def slug(name):
@@ -33,9 +35,14 @@ def render_background(cache, clip_dir, beat):
     return render_beat(cache, clip_dir, beat, source, key)
 
 
-def render_clip(cache, clip_dir, clip, trim=False):
+def render_clip(cache, clip_dir, clip, trim=False, cue=None, position=0):
     beat = clip if isinstance(clip, BeatClip) else None
     if beat:
+        if isinstance(beat.background, VisualizerClip):
+            bg = beat.background
+            source, key = render_visualizer(cache, clip_dir, bg, bg.audio or cue,
+                                            0 if bg.audio else position, "source.mp4")
+            return render_beat(cache, clip_dir, beat, source, key)
         if isinstance(beat.background, list):
             return render_background(cache, clip_dir, beat)
         clip = beat.background
@@ -98,13 +105,25 @@ def render_section(cache, section_dir, section, project, offset, workers, clip_d
     with ThreadPoolExecutor(max_workers=workers) as pool:
         jobs = []
         preview_jobs = []
-        for clip_dir, clip in zip(clip_dirs, section.clips):
-            jobs.append(pool.submit(render_clip, cache, clip_dir, clip))
+        for clip_dir, clip, (start, _) in zip(clip_dirs, section.clips, section.timeline):
+            cue = section.audio or project.audio
+            position = start if section.audio else start + offset
+            if isinstance(clip, VisualizerClip):
+                cue = clip.audio or cue
+                if clip.audio:
+                    position = 0  # The clip already specifies its own source time.
+                jobs.append(pool.submit(render_visualizer, cache, clip_dir, clip, cue, position))
+                continue
             if isinstance(clip, BeatClip):
+                begin = len(preview_jobs)
                 for directory, part in beat_previews(clip_dir, clip):
                     previews.add(directory)
                     preview_jobs.append(pool.submit(render_clip, cache, directory, part,
                                                     trim=clip.playback == "trim"))
+                if clip.presentation != "static":
+                    for preview in preview_jobs[begin:]:
+                        preview.result()
+            jobs.append(pool.submit(render_clip, cache, clip_dir, clip, cue=cue, position=position))
         # Consume results in YAML order, regardless of completion order.
         for clip, job in zip(section.clips, jobs):
             fx, fx_key = job.result()

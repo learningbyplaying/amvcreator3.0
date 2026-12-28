@@ -3,12 +3,13 @@ from dataclasses import dataclass
 from .audio import Audio
 from .clip import Clip
 from .beat_clip import BeatClip
+from .visualizer import VisualizerClip
 
 
 @dataclass
 class Section:
     name: str
-    clips: list[Clip | BeatClip]
+    clips: list[Clip | BeatClip | VisualizerClip]
     audio: Audio | None
 
     @property

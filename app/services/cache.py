@@ -16,14 +16,14 @@ class Cache:
         self._locks = {}
         self._guard = Lock()
 
-    def build(self, target, key, args, playlist=None):
+    def build(self, target, key, args, playlist=None, *, writer=None):
         # Two clips may share a source or even the same transformation.
         with self._guard:
             lock = self._locks.setdefault(key, Lock())
         with lock:
-            return self._build(target, key, args, playlist)
+            return self._build(target, key, args, playlist, writer)
 
-    def _build(self, target, key, args, playlist):
+    def _build(self, target, key, args, playlist, writer):
         target.parent.mkdir(parents=True, exist_ok=True)
         cached = self.root / f"{key}{target.suffix}"
         meta = cached.with_suffix(".json")
@@ -35,7 +35,10 @@ class Cache:
             work = Path(tmp) / f"render{target.suffix}"
             if not valid:
                 print("RENDER", target, flush=True)
-                encode(args, work, playlist)
+                if writer is None:
+                    encode(args, work, playlist)
+                else:
+                    writer(work)
                 work.replace(cached)
                 meta.write_text(json.dumps(stamp(cached)))
             else:
